@@ -1,4 +1,3 @@
-
 # bayes_module/inference.py
 
 import itertools
@@ -169,17 +168,66 @@ def probability_of_story(story):
 
 
 # --------------------------------------------------
-# CHECK: All 1,024 stories must sum to 1
+# PART 3: Answer a question
+# --------------------------------------------------
+
+def query(target, evidence):
+    """
+    Calculate the probability distribution of a target node
+    given observed evidence.
+    """
+
+    # Create one total for each possible state of the target.
+    totals = {
+        state: 0.0 for state in NODE_STATES[target]
+    }
+
+    
+
+    for combo in itertools.product(*NODE_STATES.values()):
+        story = dict(zip(NODE_STATES.keys(), combo))
+
+        # Skip stories that contradict the evidence.
+        if any(story[node] != value
+               for node, value in evidence.items()):
+            continue
+
+    
+
+        totals[story[target]] += probability_of_story(story)
+
+    # Normalize the probabilities.
+    grand_total = sum(totals.values())
+
+    result = {
+        state: value / grand_total
+        for state, value in totals.items()
+    }
+
+    return result
+
+
+# --------------------------------------------------
+# CHECKS
 # --------------------------------------------------
 
 if __name__ == "__main__":
 
+    # All 1,024 stories must sum to 1.
     total = 0.0
 
     for combo in itertools.product(*NODE_STATES.values()):
-
         story = dict(zip(NODE_STATES.keys(), combo))
-
         total += probability_of_story(story)
 
     print("Sum of all stories:", total)
+
+    # Test the new function.
+    print(query("MonthlyCostOverrun", {}))
+    print(query("MonthlyCostOverrun", {"CostAnomalyAlert": "Fired"}))
+
+    print(query("MonthlyCostOverrun", {"CostAnomalyAlert": "Fired", "ForecastVariance": "High"}))
+    print(query("MonthlyCostOverrun", {"CostAnomalyAlert": "Not_Fired", "ForecastVariance": "Normal"}))
+    print(query("AutoscalingMisconfigured", {"ExcessComputeUsage": "Yes"}))
+    print(query("AutoscalingMisconfigured", {"ExcessComputeUsage": "Yes", "TrafficSpike": "Yes"}))
+    print(query("MonthlyCostOverrun", {"CostAnomalyAlert": "Fired", "ForecastVariance": "High", "GenAIWorkloadRunning": "Yes"}))
