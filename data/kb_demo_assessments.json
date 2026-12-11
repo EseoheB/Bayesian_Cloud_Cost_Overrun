@@ -1,0 +1,163 @@
+{
+  "source": "Knowledge Base evidence -> assess_account",
+  "accounts": [
+    {
+      "account_id": "D",
+      "p_overrun": 0.45216915064159585,
+      "monthly_bill": 45000.0,
+      "avoidable_cost": 4500.0,
+      "threshold": 0.027777777777777776,
+      "expected_loss": 2034.7611778871812,
+      "flag": true,
+      "evidence": {
+        "CostAnomalyAlert": "Not_Fired",
+        "ForecastVariance": "High",
+        "GenAIWorkloadRunning": "Yes"
+      },
+      "unknown_nodes": [
+        "TrafficSpike",
+        "AutoscalingMisconfigured",
+        "IdleOrphanedResources",
+        "CommitmentCoverage"
+      ],
+      "fix_targets": {
+        "remove_idle": [],
+        "fix_autoscaling": [],
+        "cap_genai": [
+          "D-genai-1"
+        ]
+      }
+    },
+    {
+      "account_id": "A",
+      "p_overrun": 0.9492608189824365,
+      "monthly_bill": 20000.0,
+      "avoidable_cost": 2000.0,
+      "threshold": 0.0625,
+      "expected_loss": 1898.521637964873,
+      "flag": true,
+      "evidence": {
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High",
+        "GenAIWorkloadRunning": "Yes"
+      },
+      "unknown_nodes": [
+        "TrafficSpike",
+        "AutoscalingMisconfigured",
+        "IdleOrphanedResources",
+        "CommitmentCoverage"
+      ],
+      "fix_targets": {
+        "remove_idle": [],
+        "fix_autoscaling": [],
+        "cap_genai": [
+          "A-genai-1"
+        ]
+      }
+    },
+    {
+      "account_id": "E",
+      "p_overrun": 0.9879440776562306,
+      "monthly_bill": 8000.0,
+      "avoidable_cost": 800.0,
+      "threshold": 0.15625,
+      "expected_loss": 790.3552621249845,
+      "flag": true,
+      "evidence": {
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High",
+        "GenAIWorkloadRunning": "No",
+        "IdleOrphanedResources": "Yes"
+      },
+      "unknown_nodes": [
+        "TrafficSpike",
+        "AutoscalingMisconfigured",
+        "CommitmentCoverage"
+      ],
+      "fix_targets": {
+        "remove_idle": [
+          "E-disk-old"
+        ],
+        "fix_autoscaling": [],
+        "cap_genai": []
+      }
+    },
+    {
+      "account_id": "C",
+      "p_overrun": 0.4640949498957992,
+      "monthly_bill": 12000.0,
+      "avoidable_cost": 1200.0,
+      "threshold": 0.10416666666666667,
+      "expected_loss": 556.913939874959,
+      "flag": true,
+      "evidence": {
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "Normal",
+        "GenAIWorkloadRunning": "No"
+      },
+      "unknown_nodes": [
+        "TrafficSpike",
+        "AutoscalingMisconfigured",
+        "IdleOrphanedResources",
+        "CommitmentCoverage"
+      ],
+      "fix_targets": {
+        "remove_idle": [],
+        "fix_autoscaling": [],
+        "cap_genai": []
+      }
+    },
+    {
+      "account_id": "F",
+      "p_overrun": 0.06312481139818807,
+      "monthly_bill": 30000.0,
+      "avoidable_cost": 3000.0,
+      "threshold": 0.041666666666666664,
+      "expected_loss": 189.3744341945642,
+      "flag": true,
+      "evidence": {
+        "CostAnomalyAlert": "Not_Fired",
+        "ForecastVariance": "Normal",
+        "GenAIWorkloadRunning": "Yes"
+      },
+      "unknown_nodes": [
+        "TrafficSpike",
+        "AutoscalingMisconfigured",
+        "IdleOrphanedResources",
+        "CommitmentCoverage"
+      ],
+      "fix_targets": {
+        "remove_idle": [],
+        "fix_autoscaling": [],
+        "cap_genai": [
+          "F-genai-1"
+        ]
+      }
+    },
+    {
+      "account_id": "B",
+      "p_overrun": 0.03679999920278088,
+      "monthly_bill": 3000.0,
+      "avoidable_cost": 300.0,
+      "threshold": 0.4166666666666667,
+      "expected_loss": 11.039999760834265,
+      "flag": false,
+      "evidence": {
+        "CostAnomalyAlert": "Not_Fired",
+        "ForecastVariance": "Normal",
+        "GenAIWorkloadRunning": "No"
+      },
+      "unknown_nodes": [
+        "TrafficSpike",
+        "AutoscalingMisconfigured",
+        "IdleOrphanedResources",
+        "CommitmentCoverage"
+      ],
+      "fix_targets": {
+        "remove_idle": [],
+        "fix_autoscaling": [],
+        "cap_genai": []
+      }
+    }
+  ]
+}
