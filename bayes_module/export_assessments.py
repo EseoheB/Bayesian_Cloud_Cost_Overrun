@@ -4,36 +4,118 @@ from pathlib import Path
 from bayes_module.assess import assess_account
 from bayes_module.decision import REVIEW_COST, REVIEW_HOURS, OVERRUN_SHARE
 from bayes_module.evaluate import load_accounts, full_evidence
+from bayes_module.whatif import what_if
 
 DATA_FOLDER = Path(__file__).resolve().parent.parent / "data"
 ASSESSMENTS_FILE = DATA_FOLDER / "assessments.json"
-SCENARIO_FILE = DATA_FOLDER / "planning_scenario.json"
+PLANNER_FILE = DATA_FOLDER / "planner_risks.json"
+TRUTH_FILE = DATA_FOLDER / "ground_truth.json"
 
-# Default planning scenario. These are our assumptions, and the planner
-# can change them. The small scenario has more flagged accounts than the
-# analysts have hours for, so the accounts compete for the same hours.
-SCENARIO_TOP_N = 15
-SCENARIO_ANALYSTS = 2
-SCENARIO_HOURS_PER_ANALYST = 10
+# The planner fixes these two causes. In real life nobody knows
+# them up front, so the model must not see them. It infers them.
+HIDDEN_NODES = ["IdleOrphanedResources", "AutoscalingMisconfigured"]
+
+PLANNER_SOURCE = (
+    "Synthetic accounts (seed 42) scored by the Bayesian network. "
+    "Evidence is observable signals only: traffic spike, commitment "
+    "coverage, GenAI workload, cost alert and forecast. Idle resources "
+    "and autoscaling are hidden and inferred by the network."
+)
+
+TRUTH_NOTE = (
+    "For scoring only. The planner must not read this file when "
+    "choosing a plan. Join to planner_risks.json by account_id."
+)
 
 
-def build_assessments():
-    accounts = load_accounts()
-    assessments = []
+def observable_evidence(account):
+    """Everything we know about an account except the hidden causes."""
+    return {
+        node: state
+        for node, state in full_evidence(account).items()
+        if node not in HIDDEN_NODES
+    }
 
-    for account in accounts:
-        evidence = full_evidence(account)
+
+def is_yes(value):
+    return str(value).strip().lower() in ("yes", "true", "1")
+
+
+def true_causes(account):
+    """The causes that really exist in the synthetic account."""
+    states = full_evidence(account)
+    return {
+        "idle": states["IdleOrphanedResources"] == "Yes",
+        "autoscaling": states["AutoscalingMisconfigured"] == "Yes",
+        "genai": states["GenAIWorkloadRunning"] == "Yes",
+        "traffic_spike": states["TrafficSpike"] == "Yes",
+        "low_commitment": states["CommitmentCoverage"] == "Low",
+    }
+
+
+def round_all(values, digits=4):
+    return {key: round(float(value), digits) for key, value in values.items()}
+
+
+def build_rows():
+    rows = []
+
+    for account in load_accounts():
+        evidence = observable_evidence(account)
 
         result = assess_account(
             evidence,
             account["monthly_bill"],
             account["account_id"]
         )
+        extra = what_if(evidence)
 
-        assessments.append({
+        # The "no fixes" risk must equal the account's current risk.
+        if abs(extra["risk_after_fixes"]["none"] - result["p_overrun"]) > 1e-9:
+            raise ValueError(
+                f"Risk mismatch for account {account['account_id']}"
+            )
+
+        rows.append({
+            "account": account,
+            "evidence": evidence,
+            "result": result,
+            "extra": extra,
+        })
+
+    # Highest expected loss first
+    rows.sort(key=lambda row: row["result"]["expected_loss"], reverse=True)
+    return rows
+
+
+def build_planner_file(rows):
+    accounts = []
+
+    for row in rows:
+        result = row["result"]
+        accounts.append({
             "account_id": result["account_id"],
             "monthly_bill": round(result["monthly_bill"], 2),
-            "evidence": evidence,
+            "evidence": row["evidence"],
+            "p_overrun": round(result["p_overrun"], 4),
+            "avoidable_cost": round(result["avoidable_cost"], 2),
+            "expected_loss": round(result["expected_loss"], 2),
+            "p_causes": round_all(row["extra"]["p_causes"]),
+            "risk_after_fixes": round_all(row["extra"]["risk_after_fixes"]),
+        })
+
+    return {"source": PLANNER_SOURCE, "accounts": accounts}
+
+
+def build_assessments_file(rows):
+    accounts = []
+
+    for row in rows:
+        result = row["result"]
+        accounts.append({
+            "account_id": result["account_id"],
+            "monthly_bill": round(result["monthly_bill"], 2),
+            "evidence": row["evidence"],
             "p_overrun": round(result["p_overrun"], 4),
             "avoidable_cost": round(result["avoidable_cost"], 2),
             "threshold": round(result["threshold"], 4),
@@ -43,38 +125,27 @@ def build_assessments():
             "flag": result["flag"],
         })
 
-    # Highest expected loss first
-    assessments.sort(key=lambda item: item["expected_loss"], reverse=True)
-
     return {
         "review_cost": REVIEW_COST,
         "review_hours": REVIEW_HOURS,
         "overrun_share": OVERRUN_SHARE,
-        "accounts": assessments,
+        "accounts": accounts,
     }
 
 
-def build_scenario(assessments):
-    flagged = [
-        account for account in assessments["accounts"]
-        if account["flag"]
-    ]
+def build_truth_file(rows):
+    accounts = []
 
-    top_accounts = flagged[:SCENARIO_TOP_N]
+    for row in rows:
+        account = row["account"]
+        accounts.append({
+            "account_id": account["account_id"],
+            "monthly_bill": round(account["monthly_bill"], 2),
+            "true_causes": true_causes(account),
+            "actual_overrun": is_yes(account["actual_overrun"]),
+        })
 
-    total_hours = SCENARIO_ANALYSTS * SCENARIO_HOURS_PER_ANALYST
-    hours_needed = sum(account["review_hours"] for account in top_accounts)
-
-    return {
-        "review_cost": assessments["review_cost"],
-        "resources": {
-            "analysts": SCENARIO_ANALYSTS,
-            "hours_per_analyst": SCENARIO_HOURS_PER_ANALYST,
-            "total_hours": total_hours,
-        },
-        "hours_needed_to_review_all": hours_needed,
-        "accounts": top_accounts,
-    }
+    return {"note": TRUTH_NOTE, "accounts": accounts}
 
 
 def write_json(path, data):
@@ -85,20 +156,24 @@ def write_json(path, data):
 
 
 def main():
-    assessments = build_assessments()
-    scenario = build_scenario(assessments)
+    rows = build_rows()
 
+    planner = build_planner_file(rows)
+    assessments = build_assessments_file(rows)
+    truth = build_truth_file(rows)
+
+    write_json(PLANNER_FILE, planner)
     write_json(ASSESSMENTS_FILE, assessments)
-    write_json(SCENARIO_FILE, scenario)
+    write_json(TRUTH_FILE, truth)
 
-    flagged_count = sum(1 for a in assessments["accounts"] if a["flag"])
+    flagged = sum(1 for account in assessments["accounts"] if account["flag"])
+    overruns = sum(1 for account in truth["accounts"] if account["actual_overrun"])
 
+    print(f"Wrote {len(planner['accounts'])} accounts to {PLANNER_FILE}")
     print(f"Wrote {len(assessments['accounts'])} accounts "
-          f"({flagged_count} flagged) to {ASSESSMENTS_FILE}")
-    print(f"Wrote {len(scenario['accounts'])} accounts to {SCENARIO_FILE}")
-    print(f"Scenario: {scenario['resources']['total_hours']} analyst hours "
-          f"available, {scenario['hours_needed_to_review_all']} needed "
-          f"to review them all")
+          f"({flagged} flagged) to {ASSESSMENTS_FILE}")
+    print(f"Wrote {len(truth['accounts'])} accounts "
+          f"({overruns} real overruns) to {TRUTH_FILE}")
 
 
 if __name__ == "__main__":

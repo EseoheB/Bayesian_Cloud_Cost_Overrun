@@ -1,0 +1,4805 @@
+{
+  "note": "For scoring only. The planner must not read this file when choosing a plan. Join to planner_risks.json by account_id.",
+  "accounts": [
+    {
+      "account_id": "A161",
+      "monthly_bill": 100000.0,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A058",
+      "monthly_bill": 100000.0,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A218",
+      "monthly_bill": 71352.62,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A235",
+      "monthly_bill": 65829.21,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A222",
+      "monthly_bill": 52181.09,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A372",
+      "monthly_bill": 49913.98,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A187",
+      "monthly_bill": 45774.15,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A034",
+      "monthly_bill": 42909.96,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A243",
+      "monthly_bill": 41712.97,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A317",
+      "monthly_bill": 37474.71,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A004",
+      "monthly_bill": 37168.44,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A089",
+      "monthly_bill": 35322.67,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A388",
+      "monthly_bill": 32927.88,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A352",
+      "monthly_bill": 61770.84,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A211",
+      "monthly_bill": 30820.59,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A272",
+      "monthly_bill": 30686.89,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A077",
+      "monthly_bill": 30296.8,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A051",
+      "monthly_bill": 30254.66,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A193",
+      "monthly_bill": 27622.11,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A339",
+      "monthly_bill": 28015.91,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A091",
+      "monthly_bill": 26595.17,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A180",
+      "monthly_bill": 27484.54,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A012",
+      "monthly_bill": 26817.75,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A190",
+      "monthly_bill": 26182.63,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A325",
+      "monthly_bill": 26600.45,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A378",
+      "monthly_bill": 24862.82,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A100",
+      "monthly_bill": 25300.73,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A028",
+      "monthly_bill": 24840.64,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A249",
+      "monthly_bill": 27515.72,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A031",
+      "monthly_bill": 49888.43,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A201",
+      "monthly_bill": 22271.72,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A007",
+      "monthly_bill": 23107.8,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A010",
+      "monthly_bill": 22369.04,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A261",
+      "monthly_bill": 22936.4,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A219",
+      "monthly_bill": 35499.72,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A341",
+      "monthly_bill": 22573.75,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A157",
+      "monthly_bill": 22533.57,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A225",
+      "monthly_bill": 21178.49,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A025",
+      "monthly_bill": 21584.56,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A294",
+      "monthly_bill": 21931.34,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A266",
+      "monthly_bill": 20370.95,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A358",
+      "monthly_bill": 20792.04,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A121",
+      "monthly_bill": 20462.79,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A302",
+      "monthly_bill": 19520.25,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A244",
+      "monthly_bill": 19833.25,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A301",
+      "monthly_bill": 18797.97,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A009",
+      "monthly_bill": 18140.72,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A082",
+      "monthly_bill": 17810.05,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A264",
+      "monthly_bill": 23659.21,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A233",
+      "monthly_bill": 17508.73,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A160",
+      "monthly_bill": 34032.82,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A006",
+      "monthly_bill": 16121.06,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A047",
+      "monthly_bill": 15202.21,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A118",
+      "monthly_bill": 15550.26,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A003",
+      "monthly_bill": 28683.97,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A206",
+      "monthly_bill": 28096.39,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A343",
+      "monthly_bill": 22444.26,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A129",
+      "monthly_bill": 14861.66,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A214",
+      "monthly_bill": 14937.82,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A362",
+      "monthly_bill": 14832.32,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A188",
+      "monthly_bill": 14500.66,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A014",
+      "monthly_bill": 13794.57,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A313",
+      "monthly_bill": 14023.92,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A087",
+      "monthly_bill": 29291.69,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A110",
+      "monthly_bill": 14066.04,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A037",
+      "monthly_bill": 13913.03,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A269",
+      "monthly_bill": 13449.67,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A029",
+      "monthly_bill": 13844.39,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A350",
+      "monthly_bill": 13410.5,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A337",
+      "monthly_bill": 12554.14,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A371",
+      "monthly_bill": 12886.83,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A321",
+      "monthly_bill": 12807.25,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A040",
+      "monthly_bill": 12771.94,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A389",
+      "monthly_bill": 11994.88,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A052",
+      "monthly_bill": 12224.31,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A251",
+      "monthly_bill": 12164.71,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A017",
+      "monthly_bill": 18878.47,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A213",
+      "monthly_bill": 18983.22,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A056",
+      "monthly_bill": 11501.18,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A090",
+      "monthly_bill": 11741.52,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A024",
+      "monthly_bill": 11377.83,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A143",
+      "monthly_bill": 11297.94,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A228",
+      "monthly_bill": 12026.9,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A365",
+      "monthly_bill": 20709.23,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A312",
+      "monthly_bill": 11330.52,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A036",
+      "monthly_bill": 10808.71,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A124",
+      "monthly_bill": 28161.4,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A295",
+      "monthly_bill": 10499.31,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A153",
+      "monthly_bill": 10276.91,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A151",
+      "monthly_bill": 13686.39,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A286",
+      "monthly_bill": 10259.96,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A148",
+      "monthly_bill": 10156.14,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A104",
+      "monthly_bill": 9629.57,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A182",
+      "monthly_bill": 9868.13,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A374",
+      "monthly_bill": 9999.32,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A192",
+      "monthly_bill": 9136.76,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A115",
+      "monthly_bill": 9022.9,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A370",
+      "monthly_bill": 9146.27,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A207",
+      "monthly_bill": 14047.74,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A135",
+      "monthly_bill": 9185.17,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A086",
+      "monthly_bill": 8752.22,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A279",
+      "monthly_bill": 8769.24,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A185",
+      "monthly_bill": 8625.72,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A084",
+      "monthly_bill": 8380.08,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A023",
+      "monthly_bill": 13116.12,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A308",
+      "monthly_bill": 8017.61,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A351",
+      "monthly_bill": 7957.98,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A265",
+      "monthly_bill": 8157.41,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A080",
+      "monthly_bill": 8043.97,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A075",
+      "monthly_bill": 7469.38,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A336",
+      "monthly_bill": 13821.33,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A184",
+      "monthly_bill": 15621.39,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A176",
+      "monthly_bill": 7360.0,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A223",
+      "monthly_bill": 7559.26,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A162",
+      "monthly_bill": 19444.04,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A260",
+      "monthly_bill": 7121.5,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A061",
+      "monthly_bill": 7210.95,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A366",
+      "monthly_bill": 7344.27,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A344",
+      "monthly_bill": 7258.2,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A033",
+      "monthly_bill": 6927.1,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A290",
+      "monthly_bill": 7102.71,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A318",
+      "monthly_bill": 11344.55,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A159",
+      "monthly_bill": 6657.14,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A030",
+      "monthly_bill": 6753.93,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A098",
+      "monthly_bill": 8708.14,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A359",
+      "monthly_bill": 6600.15,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A049",
+      "monthly_bill": 6396.51,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A349",
+      "monthly_bill": 6447.54,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A221",
+      "monthly_bill": 11554.76,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A227",
+      "monthly_bill": 6139.04,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A376",
+      "monthly_bill": 5851.22,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A105",
+      "monthly_bill": 15885.82,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A064",
+      "monthly_bill": 5804.2,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A335",
+      "monthly_bill": 5961.61,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A088",
+      "monthly_bill": 5752.11,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A248",
+      "monthly_bill": 5977.21,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A391",
+      "monthly_bill": 6058.6,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A032",
+      "monthly_bill": 10561.77,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A041",
+      "monthly_bill": 6524.96,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A226",
+      "monthly_bill": 5671.32,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A354",
+      "monthly_bill": 5556.22,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A220",
+      "monthly_bill": 5710.43,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A346",
+      "monthly_bill": 10575.83,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A081",
+      "monthly_bill": 5559.84,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A183",
+      "monthly_bill": 13656.85,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A280",
+      "monthly_bill": 5413.96,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A268",
+      "monthly_bill": 5276.38,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A327",
+      "monthly_bill": 5380.94,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A054",
+      "monthly_bill": 5214.03,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A008",
+      "monthly_bill": 10058.56,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A203",
+      "monthly_bill": 9496.81,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A196",
+      "monthly_bill": 4904.58,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A186",
+      "monthly_bill": 5806.67,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A174",
+      "monthly_bill": 4893.62,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A142",
+      "monthly_bill": 4808.38,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A303",
+      "monthly_bill": 4810.1,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A200",
+      "monthly_bill": 4610.8,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A079",
+      "monthly_bill": 6910.99,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A122",
+      "monthly_bill": 4765.72,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A013",
+      "monthly_bill": 4652.92,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A050",
+      "monthly_bill": 4603.88,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A273",
+      "monthly_bill": 4476.37,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A292",
+      "monthly_bill": 4407.36,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A150",
+      "monthly_bill": 4353.93,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A381",
+      "monthly_bill": 9072.23,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A324",
+      "monthly_bill": 6802.8,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A177",
+      "monthly_bill": 6368.1,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A125",
+      "monthly_bill": 7774.07,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A357",
+      "monthly_bill": 4087.94,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A340",
+      "monthly_bill": 4136.4,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A356",
+      "monthly_bill": 4048.85,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A021",
+      "monthly_bill": 4283.98,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A246",
+      "monthly_bill": 10762.8,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A373",
+      "monthly_bill": 4102.03,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A204",
+      "monthly_bill": 4048.21,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A332",
+      "monthly_bill": 4934.27,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A057",
+      "monthly_bill": 6864.0,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A329",
+      "monthly_bill": 5368.77,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A202",
+      "monthly_bill": 3604.28,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A353",
+      "monthly_bill": 3476.61,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A011",
+      "monthly_bill": 7219.44,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A016",
+      "monthly_bill": 6274.34,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A092",
+      "monthly_bill": 3477.59,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A241",
+      "monthly_bill": 5553.21,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A149",
+      "monthly_bill": 3283.06,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A278",
+      "monthly_bill": 5358.16,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A093",
+      "monthly_bill": 5903.11,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A255",
+      "monthly_bill": 47440.51,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A123",
+      "monthly_bill": 65017.57,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A390",
+      "monthly_bill": 2998.22,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A101",
+      "monthly_bill": 5614.09,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A073",
+      "monthly_bill": 45264.43,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A116",
+      "monthly_bill": 7358.43,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A287",
+      "monthly_bill": 2741.76,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A276",
+      "monthly_bill": 2721.05,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A096",
+      "monthly_bill": 4217.27,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A314",
+      "monthly_bill": 2648.66,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A333",
+      "monthly_bill": 2557.1,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A094",
+      "monthly_bill": 36969.82,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A163",
+      "monthly_bill": 3624.14,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A156",
+      "monthly_bill": 3814.2,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A139",
+      "monthly_bill": 4448.38,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A369",
+      "monthly_bill": 4719.75,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A215",
+      "monthly_bill": 34010.01,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A019",
+      "monthly_bill": 4463.72,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A209",
+      "monthly_bill": 4003.82,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A194",
+      "monthly_bill": 3106.27,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A027",
+      "monthly_bill": 2000.0,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A258",
+      "monthly_bill": 2000.0,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A300",
+      "monthly_bill": 29198.66,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A306",
+      "monthly_bill": 47813.54,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A067",
+      "monthly_bill": 47129.78,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A256",
+      "monthly_bill": 26938.49,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A208",
+      "monthly_bill": 70136.01,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A106",
+      "monthly_bill": 2642.46,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A170",
+      "monthly_bill": 3600.77,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A133",
+      "monthly_bill": 43805.54,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A111",
+      "monthly_bill": 4258.77,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A293",
+      "monthly_bill": 4111.82,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A285",
+      "monthly_bill": 41208.36,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A109",
+      "monthly_bill": 2477.29,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A164",
+      "monthly_bill": 40167.4,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A171",
+      "monthly_bill": 2633.13,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A167",
+      "monthly_bill": 29794.92,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A095",
+      "monthly_bill": 19988.32,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A320",
+      "monthly_bill": 32886.68,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A172",
+      "monthly_bill": 25996.14,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A298",
+      "monthly_bill": 18657.71,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A245",
+      "monthly_bill": 32007.54,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A035",
+      "monthly_bill": 47109.55,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A224",
+      "monthly_bill": 17434.23,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A154",
+      "monthly_bill": 2913.01,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A216",
+      "monthly_bill": 2851.87,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A020",
+      "monthly_bill": 23004.84,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A262",
+      "monthly_bill": 16030.67,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A099",
+      "monthly_bill": 41145.62,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A145",
+      "monthly_bill": 21448.58,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A384",
+      "monthly_bill": 14583.26,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A377",
+      "monthly_bill": 25427.85,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A065",
+      "monthly_bill": 35658.09,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A398",
+      "monthly_bill": 33937.26,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A394",
+      "monthly_bill": 12327.72,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A055",
+      "monthly_bill": 32378.44,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A026",
+      "monthly_bill": 17101.69,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A291",
+      "monthly_bill": 16779.71,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A326",
+      "monthly_bill": 30863.93,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A360",
+      "monthly_bill": 30442.11,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A199",
+      "monthly_bill": 28789.85,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A345",
+      "monthly_bill": 14743.14,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A282",
+      "monthly_bill": 27220.11,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A299",
+      "monthly_bill": 27202.92,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A252",
+      "monthly_bill": 14405.43,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A212",
+      "monthly_bill": 14358.07,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A297",
+      "monthly_bill": 14109.52,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A178",
+      "monthly_bill": 9785.59,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A072",
+      "monthly_bill": 13717.69,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A070",
+      "monthly_bill": 13707.19,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A198",
+      "monthly_bill": 16864.52,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A386",
+      "monthly_bill": 24841.52,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A289",
+      "monthly_bill": 24261.03,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A316",
+      "monthly_bill": 16027.7,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A375",
+      "monthly_bill": 12908.21,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A102",
+      "monthly_bill": 23494.91,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A097",
+      "monthly_bill": 22759.62,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A205",
+      "monthly_bill": 14968.36,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A165",
+      "monthly_bill": 12207.48,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A315",
+      "monthly_bill": 8556.0,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A330",
+      "monthly_bill": 14285.4,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A128",
+      "monthly_bill": 13901.64,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A400",
+      "monthly_bill": 21022.9,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A015",
+      "monthly_bill": 7931.64,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A181",
+      "monthly_bill": 13539.84,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A229",
+      "monthly_bill": 20164.25,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A189",
+      "monthly_bill": 20058.22,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A242",
+      "monthly_bill": 7551.71,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A382",
+      "monthly_bill": 10489.57,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A191",
+      "monthly_bill": 10185.59,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A364",
+      "monthly_bill": 12211.92,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A062",
+      "monthly_bill": 9809.92,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A392",
+      "monthly_bill": 12018.94,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A309",
+      "monthly_bill": 12012.6,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A144",
+      "monthly_bill": 9475.89,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A334",
+      "monthly_bill": 17556.34,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A045",
+      "monthly_bill": 17448.36,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A152",
+      "monthly_bill": 11294.1,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A230",
+      "monthly_bill": 11159.35,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A060",
+      "monthly_bill": 16851.29,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A355",
+      "monthly_bill": 16816.08,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A195",
+      "monthly_bill": 8785.5,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A120",
+      "monthly_bill": 16409.12,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A053",
+      "monthly_bill": 10545.19,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A136",
+      "monthly_bill": 15682.1,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A379",
+      "monthly_bill": 15545.41,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A257",
+      "monthly_bill": 15518.81,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A231",
+      "monthly_bill": 5824.89,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A066",
+      "monthly_bill": 8148.41,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A283",
+      "monthly_bill": 9999.73,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A078",
+      "monthly_bill": 7964.84,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A238",
+      "monthly_bill": 5646.26,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A018",
+      "monthly_bill": 14749.69,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A166",
+      "monthly_bill": 9725.85,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A168",
+      "monthly_bill": 9712.05,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A071",
+      "monthly_bill": 9566.39,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A281",
+      "monthly_bill": 14402.29,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A155",
+      "monthly_bill": 5403.68,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A331",
+      "monthly_bill": 9201.39,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A140",
+      "monthly_bill": 5268.03,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A005",
+      "monthly_bill": 13764.16,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A039",
+      "monthly_bill": 8937.14,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A197",
+      "monthly_bill": 13439.72,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A367",
+      "monthly_bill": 8348.86,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A271",
+      "monthly_bill": 6692.79,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A368",
+      "monthly_bill": 8257.31,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A319",
+      "monthly_bill": 8216.95,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A001",
+      "monthly_bill": 12342.37,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A342",
+      "monthly_bill": 12177.04,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A117",
+      "monthly_bill": 11494.99,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A347",
+      "monthly_bill": 7564.15,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A210",
+      "monthly_bill": 6015.65,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A146",
+      "monthly_bill": 11131.61,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A240",
+      "monthly_bill": 7260.04,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A076",
+      "monthly_bill": 10977.12,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A113",
+      "monthly_bill": 7192.49,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A085",
+      "monthly_bill": 10789.87,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A247",
+      "monthly_bill": 7035.75,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A277",
+      "monthly_bill": 5660.25,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A130",
+      "monthly_bill": 4001.09,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A310",
+      "monthly_bill": 10291.39,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A305",
+      "monthly_bill": 10011.0,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A383",
+      "monthly_bill": 3708.05,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A236",
+      "monthly_bill": 9728.43,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A169",
+      "monthly_bill": 3624.8,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A237",
+      "monthly_bill": 6218.02,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A132",
+      "monthly_bill": 5015.77,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A107",
+      "monthly_bill": 9114.51,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A304",
+      "monthly_bill": 9050.26,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A397",
+      "monthly_bill": 5906.99,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A046",
+      "monthly_bill": 4727.77,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A158",
+      "monthly_bill": 5860.39,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A068",
+      "monthly_bill": 8838.94,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A311",
+      "monthly_bill": 5722.74,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A361",
+      "monthly_bill": 8652.07,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A217",
+      "monthly_bill": 8635.12,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A232",
+      "monthly_bill": 8272.45,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A380",
+      "monthly_bill": 5402.51,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A239",
+      "monthly_bill": 4286.46,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A127",
+      "monthly_bill": 5153.54,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A179",
+      "monthly_bill": 4135.24,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A399",
+      "monthly_bill": 4726.5,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A112",
+      "monthly_bill": 3773.79,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A138",
+      "monthly_bill": 7051.62,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A288",
+      "monthly_bill": 3724.65,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A396",
+      "monthly_bill": 4610.21,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A259",
+      "monthly_bill": 6958.96,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A131",
+      "monthly_bill": 4531.41,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A134",
+      "monthly_bill": 4452.97,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A141",
+      "monthly_bill": 6645.39,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A284",
+      "monthly_bill": 3497.87,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A044",
+      "monthly_bill": 6550.46,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A043",
+      "monthly_bill": 4024.55,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A267",
+      "monthly_bill": 3993.43,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A022",
+      "monthly_bill": 3943.35,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": true
+    },
+    {
+      "account_id": "A263",
+      "monthly_bill": 2257.64,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A234",
+      "monthly_bill": 3670.56,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A270",
+      "monthly_bill": 3632.48,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A338",
+      "monthly_bill": 3603.63,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A393",
+      "monthly_bill": 5448.03,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A074",
+      "monthly_bill": 2884.03,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A042",
+      "monthly_bill": 5354.84,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A253",
+      "monthly_bill": 2000.0,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A275",
+      "monthly_bill": 2000.0,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A002",
+      "monthly_bill": 2622.55,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A147",
+      "monthly_bill": 4845.95,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A069",
+      "monthly_bill": 3080.3,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A038",
+      "monthly_bill": 3050.77,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A126",
+      "monthly_bill": 4608.21,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A048",
+      "monthly_bill": 2453.7,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A250",
+      "monthly_bill": 4357.54,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A385",
+      "monthly_bill": 4255.93,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A059",
+      "monthly_bill": 4197.15,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A103",
+      "monthly_bill": 3968.25,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A063",
+      "monthly_bill": 2000.0,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": true,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A274",
+      "monthly_bill": 3748.75,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A363",
+      "monthly_bill": 2000.0,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": true,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A108",
+      "monthly_bill": 2438.33,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A296",
+      "monthly_bill": 3682.8,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A119",
+      "monthly_bill": 3425.37,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A307",
+      "monthly_bill": 3422.47,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A114",
+      "monthly_bill": 2101.31,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A322",
+      "monthly_bill": 3105.07,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A175",
+      "monthly_bill": 2000.0,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A348",
+      "monthly_bill": 2000.0,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A387",
+      "monthly_bill": 2000.0,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A395",
+      "monthly_bill": 2000.0,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": true
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A137",
+      "monthly_bill": 3006.7,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A083",
+      "monthly_bill": 2931.99,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": true,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A254",
+      "monthly_bill": 2815.84,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A323",
+      "monthly_bill": 2585.63,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A173",
+      "monthly_bill": 2000.0,
+      "true_causes": {
+        "idle": true,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    },
+    {
+      "account_id": "A328",
+      "monthly_bill": 2000.0,
+      "true_causes": {
+        "idle": false,
+        "autoscaling": false,
+        "genai": false,
+        "traffic_spike": false,
+        "low_commitment": false
+      },
+      "actual_overrun": false
+    }
+  ]
+}
