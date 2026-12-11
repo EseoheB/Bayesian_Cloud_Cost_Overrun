@@ -190,12 +190,20 @@ def build_child_cpds():
         },
     )
 
+    # Forecast Variance means an UPWARD revision of the month-end forecast of
+    # more than 10% since the start of the month. A downward revision counts
+    # as Normal, because it is not evidence of an overrun.
+    #
+    # Sensor model simplification: Cost Anomaly Alert and Forecast Variance are
+    # both treated as sensors that respond to Monthly Cost Overrun (the forecast
+    # also responds to GenAI). Given the overrun outcome, the alert and the
+    # forecast are independent, so neither one adds information about the cause.
     # Column order: (Overrun=Yes, GenAI=Yes), (Yes, No), (No, Yes), (No, No)
     cpd_forecast_variance = TabularCPD(
         variable="ForecastVariance",
         variable_card=2,
-        values=[[0.84, 0.75, 0.30, 0.04],   # P(Forecast goes up) for each column
-                [0.16, 0.25, 0.70, 0.96]],  # P(Forecast normal) for each column
+        values=[[0.84, 0.75, 0.30, 0.04],   # P(Forecast goes up > 10%) for each column
+                [0.16, 0.25, 0.70, 0.96]],  # P(Forecast normal or down) for each column
         evidence=["MonthlyCostOverrun", "GenAIWorkloadRunning"],
         evidence_card=[2, 2],
         state_names={
@@ -393,7 +401,7 @@ def draw_network(cost_model, file_name="cost_overrun_network.png"):
         "GenAIWorkloadRunning": "GenAI Workload\nRunning\n(Yes / No)",
         "MonthlyCostOverrun": "Monthly Cost\nOverrun\n(Yes / No)",
         "CostAnomalyAlert": "Cost Anomaly\nAlert\n(Fired / Not Fired)",
-        "ForecastVariance": "Forecast\nVariance\n(High / Normal)",
+        "ForecastVariance": "Forecast\nVariance\n(Up >10% / Normal)",
     }
 
     # Each node's role in the network decides its colour
