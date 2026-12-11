@@ -1,0 +1,185 @@
+
+# bayes_module/inference.py
+
+import itertools
+
+
+# --------------------------------------------------
+# PART 1: Define node states
+# --------------------------------------------------
+
+NODE_STATES = {
+    "TrafficSpike": ["Yes", "No"],
+    "AutoscalingMisconfigured": ["Yes", "No"],
+    "IdleOrphanedResources": ["Yes", "No"],
+    "CommitmentCoverage": ["Low", "High"],
+    "GenAIWorkloadRunning": ["Yes", "No"],
+    "ExcessComputeUsage": ["Yes", "No"],
+    "SpendInefficiency": ["Yes", "No"],
+    "MonthlyCostOverrun": ["Yes", "No"],
+    "CostAnomalyAlert": ["Fired", "Not_Fired"],
+    "ForecastVariance": ["High", "Normal"],
+}
+
+
+# --------------------------------------------------
+# Define parent relationships
+# --------------------------------------------------
+
+PARENTS = {
+    "TrafficSpike": (),
+    "AutoscalingMisconfigured": (),
+    "IdleOrphanedResources": (),
+    "CommitmentCoverage": (),
+    "GenAIWorkloadRunning": (),
+
+    "ExcessComputeUsage": (
+        "TrafficSpike",
+        "AutoscalingMisconfigured",
+    ),
+
+    "SpendInefficiency": (
+        "IdleOrphanedResources",
+        "CommitmentCoverage",
+    ),
+
+    "MonthlyCostOverrun": (
+        "ExcessComputeUsage",
+        "SpendInefficiency",
+        "GenAIWorkloadRunning",
+    ),
+
+    "CostAnomalyAlert": ("MonthlyCostOverrun",),
+
+    "ForecastVariance": (
+        "MonthlyCostOverrun",
+        "GenAIWorkloadRunning",
+    ),
+}
+
+
+# --------------------------------------------------
+# PART 1: Store conditional probability tables
+# --------------------------------------------------
+
+CPTS = {
+
+    # Root nodes
+    "TrafficSpike": {
+        (): 0.30
+    },
+
+    "AutoscalingMisconfigured": {
+        (): 0.25
+    },
+
+    "IdleOrphanedResources": {
+        (): 0.40
+    },
+
+    "CommitmentCoverage": {
+        (): 0.55
+    },
+
+    "GenAIWorkloadRunning": {
+        (): 0.58
+    },
+
+    # Intermediate nodes
+    "ExcessComputeUsage": {
+        ("Yes", "Yes"): 0.95,
+        ("Yes", "No"): 0.40,
+        ("No", "Yes"): 0.75,
+        ("No", "No"): 0.10,
+    },
+
+    "SpendInefficiency": {
+        ("Yes", "Low"): 0.95,
+        ("Yes", "High"): 0.85,
+        ("No", "Low"): 0.70,
+        ("No", "High"): 0.10,
+    },
+
+    # Main outcome
+    "MonthlyCostOverrun": {
+        ("Yes", "Yes", "Yes"): 0.90,
+        ("Yes", "Yes", "No"): 0.80,
+        ("Yes", "No", "Yes"): 0.75,
+        ("Yes", "No", "No"): 0.60,
+        ("No", "Yes", "Yes"): 0.50,
+        ("No", "Yes", "No"): 0.30,
+        ("No", "No", "Yes"): 0.25,
+        ("No", "No", "No"): 0.05,
+    },
+
+    # Evidence nodes
+    "CostAnomalyAlert": {
+        ("Yes",): 0.80,
+        ("No",): 0.15,
+    },
+
+    # Updated ForecastVariance probabilities
+    "ForecastVariance": {
+        ("Yes", "Yes"): 0.84,
+        ("Yes", "No"): 0.75,
+        ("No", "Yes"): 0.30,
+        ("No", "No"): 0.04,
+    },
+}
+
+
+# --------------------------------------------------
+# PART 2: Calculate probability of one complete story
+# --------------------------------------------------
+
+def probability_of_story(story):
+    """
+    Calculate the joint probability of one complete
+    network configuration.
+
+    Args:
+        story (dict): States of all 10 nodes.
+
+    Returns:
+        float: Joint probability of the complete story.
+    """
+
+    probability = 1.0
+
+    for node in NODE_STATES:
+
+        # Get the states of the parent nodes.
+        parent_values = tuple(
+            story[parent] for parent in PARENTS[node]
+        )
+
+        # Look up the probability of the first state.
+        first_state_probability = CPTS[node][parent_values]
+
+        # Select the probability matching the node's state.
+        if story[node] == NODE_STATES[node][0]:
+            node_probability = first_state_probability
+        else:
+            node_probability = 1 - first_state_probability
+
+        # Multiply the probability into the joint probability.
+        probability *= node_probability
+
+    return probability
+
+
+# --------------------------------------------------
+# CHECK: All 1,024 stories must sum to 1
+# --------------------------------------------------
+
+if __name__ == "__main__":
+
+    total = 0.0
+
+    for combo in itertools.product(*NODE_STATES.values()):
+
+        story = dict(zip(NODE_STATES.keys(), combo))
+
+        total += probability_of_story(story)
+
+    print("Sum of all stories:", total)
