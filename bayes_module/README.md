@@ -152,8 +152,9 @@ Total cost over 400 synthetic accounts (review costs plus missed overruns, assum
 | Review when the alert fires | C$41,640 |
 | Model, avoidable cost fixed at C$1,000 (same result on signals only or all evidence) | C$30,567 |
 | Model, avoidable cost scaled to the bill (signals only: alert and forecast) | C$31,123 |
+| Model, avoidable cost scaled to the bill (observable evidence: what the planner files use) | C$29,783 |
 | Model, avoidable cost scaled to the bill (all evidence: causes known) | C$29,819 |
 
-The exported planner files use a third setting, observable evidence (see Data), which is not in this table.
+The three scaled settings are within about 5% of each other, so this table does not show whether knowing the hidden causes helps. All three cost clearly less than never reviewing, reviewing every account, or the alert-only rule.
 
 Full tables, including results by account size, are in `results/evaluation.txt`.

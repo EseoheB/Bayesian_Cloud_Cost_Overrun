@@ -21,6 +21,11 @@ COLUMN_TO_NODE = {
 SIGNAL_COLUMNS = ["cost_anomaly_alert", "forecast_variance"]
 
 
+# The planner fixes these two causes. In real life nobody knows
+# them up front, so the observable setting hides them.
+HIDDEN_NODES = ["IdleOrphanedResources", "AutoscalingMisconfigured"]
+
+
 def load_accounts():
     with DATA.open("r", newline="", encoding="utf-8") as file:
         reader = csv.DictReader(file)
@@ -43,6 +48,15 @@ def full_evidence(account):
     return {
         node: account[column]
         for column, node in COLUMN_TO_NODE.items()
+    }
+
+
+def observable_evidence(account):
+    """Everything we know about an account except the hidden causes."""
+    return {
+        node: state
+        for node, state in full_evidence(account).items()
+        if node not in HIDDEN_NODES
     }
 
 
@@ -70,6 +84,12 @@ STRATEGIES = {
     "Model scaled (signals)": lambda account:
         assess_account(
             signal_evidence(account),
+            account["monthly_bill"]
+        )["flag"],
+
+    "Model scaled (observable evidence)": lambda account:
+        assess_account(
+            observable_evidence(account),
             account["monthly_bill"]
         )["flag"],
 
