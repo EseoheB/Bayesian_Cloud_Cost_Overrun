@@ -1,4 +1,4 @@
-# Knowledge Base (Jennifer)
+# Knowledge Base
 
 ## In one sentence
 
