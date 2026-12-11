@@ -1,0 +1,311 @@
+{
+  "review_cost": 125.0,
+  "resources": {
+    "analysts": 2,
+    "hours_per_analyst": 10,
+    "total_hours": 20
+  },
+  "hours_needed_to_review_all": 30,
+  "accounts": [
+    {
+      "account_id": "A161",
+      "monthly_bill": 100000.0,
+      "evidence": {
+        "TrafficSpike": "No",
+        "AutoscalingMisconfigured": "Yes",
+        "IdleOrphanedResources": "Yes",
+        "CommitmentCoverage": "Low",
+        "GenAIWorkloadRunning": "No",
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High"
+      },
+      "p_overrun": 0.995,
+      "avoidable_cost": 10000.0,
+      "threshold": 0.0125,
+      "expected_loss": 9949.74,
+      "net_benefit": 9824.74,
+      "review_hours": 2,
+      "flag": true
+    },
+    {
+      "account_id": "A058",
+      "monthly_bill": 100000.0,
+      "evidence": {
+        "TrafficSpike": "Yes",
+        "AutoscalingMisconfigured": "No",
+        "IdleOrphanedResources": "No",
+        "CommitmentCoverage": "Low",
+        "GenAIWorkloadRunning": "Yes",
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High"
+      },
+      "p_overrun": 0.9568,
+      "avoidable_cost": 10000.0,
+      "threshold": 0.0125,
+      "expected_loss": 9567.51,
+      "net_benefit": 9442.51,
+      "review_hours": 2,
+      "flag": true
+    },
+    {
+      "account_id": "A218",
+      "monthly_bill": 71352.62,
+      "evidence": {
+        "TrafficSpike": "Yes",
+        "AutoscalingMisconfigured": "No",
+        "IdleOrphanedResources": "Yes",
+        "CommitmentCoverage": "Low",
+        "GenAIWorkloadRunning": "Yes",
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High"
+      },
+      "p_overrun": 0.9651,
+      "avoidable_cost": 7135.26,
+      "threshold": 0.0175,
+      "expected_loss": 6886.41,
+      "net_benefit": 6761.41,
+      "review_hours": 2,
+      "flag": true
+    },
+    {
+      "account_id": "A235",
+      "monthly_bill": 65829.21,
+      "evidence": {
+        "TrafficSpike": "No",
+        "AutoscalingMisconfigured": "No",
+        "IdleOrphanedResources": "Yes",
+        "CommitmentCoverage": "Low",
+        "GenAIWorkloadRunning": "Yes",
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High"
+      },
+      "p_overrun": 0.9435,
+      "avoidable_cost": 6582.92,
+      "threshold": 0.019,
+      "expected_loss": 6211.11,
+      "net_benefit": 6086.11,
+      "review_hours": 2,
+      "flag": true
+    },
+    {
+      "account_id": "A222",
+      "monthly_bill": 52181.09,
+      "evidence": {
+        "TrafficSpike": "Yes",
+        "AutoscalingMisconfigured": "No",
+        "IdleOrphanedResources": "Yes",
+        "CommitmentCoverage": "Low",
+        "GenAIWorkloadRunning": "Yes",
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High"
+      },
+      "p_overrun": 0.9651,
+      "avoidable_cost": 5218.11,
+      "threshold": 0.024,
+      "expected_loss": 5036.12,
+      "net_benefit": 4911.12,
+      "review_hours": 2,
+      "flag": true
+    },
+    {
+      "account_id": "A372",
+      "monthly_bill": 49913.98,
+      "evidence": {
+        "TrafficSpike": "Yes",
+        "AutoscalingMisconfigured": "No",
+        "IdleOrphanedResources": "No",
+        "CommitmentCoverage": "Low",
+        "GenAIWorkloadRunning": "Yes",
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High"
+      },
+      "p_overrun": 0.9568,
+      "avoidable_cost": 4991.4,
+      "threshold": 0.025,
+      "expected_loss": 4775.53,
+      "net_benefit": 4650.53,
+      "review_hours": 2,
+      "flag": true
+    },
+    {
+      "account_id": "A187",
+      "monthly_bill": 45774.15,
+      "evidence": {
+        "TrafficSpike": "No",
+        "AutoscalingMisconfigured": "Yes",
+        "IdleOrphanedResources": "No",
+        "CommitmentCoverage": "Low",
+        "GenAIWorkloadRunning": "Yes",
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High"
+      },
+      "p_overrun": 0.9779,
+      "avoidable_cost": 4577.41,
+      "threshold": 0.0273,
+      "expected_loss": 4476.16,
+      "net_benefit": 4351.16,
+      "review_hours": 2,
+      "flag": true
+    },
+    {
+      "account_id": "A034",
+      "monthly_bill": 42909.96,
+      "evidence": {
+        "TrafficSpike": "Yes",
+        "AutoscalingMisconfigured": "No",
+        "IdleOrphanedResources": "No",
+        "CommitmentCoverage": "Low",
+        "GenAIWorkloadRunning": "No",
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High"
+      },
+      "p_overrun": 0.987,
+      "avoidable_cost": 4291.0,
+      "threshold": 0.0291,
+      "expected_loss": 4235.09,
+      "net_benefit": 4110.09,
+      "review_hours": 2,
+      "flag": true
+    },
+    {
+      "account_id": "A243",
+      "monthly_bill": 41712.97,
+      "evidence": {
+        "TrafficSpike": "No",
+        "AutoscalingMisconfigured": "Yes",
+        "IdleOrphanedResources": "No",
+        "CommitmentCoverage": "Low",
+        "GenAIWorkloadRunning": "No",
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High"
+      },
+      "p_overrun": 0.9937,
+      "avoidable_cost": 4171.3,
+      "threshold": 0.03,
+      "expected_loss": 4144.94,
+      "net_benefit": 4019.94,
+      "review_hours": 2,
+      "flag": true
+    },
+    {
+      "account_id": "A317",
+      "monthly_bill": 37474.71,
+      "evidence": {
+        "TrafficSpike": "Yes",
+        "AutoscalingMisconfigured": "Yes",
+        "IdleOrphanedResources": "No",
+        "CommitmentCoverage": "Low",
+        "GenAIWorkloadRunning": "No",
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High"
+      },
+      "p_overrun": 0.996,
+      "avoidable_cost": 3747.47,
+      "threshold": 0.0334,
+      "expected_loss": 3732.54,
+      "net_benefit": 3607.54,
+      "review_hours": 2,
+      "flag": true
+    },
+    {
+      "account_id": "A004",
+      "monthly_bill": 37168.44,
+      "evidence": {
+        "TrafficSpike": "No",
+        "AutoscalingMisconfigured": "No",
+        "IdleOrphanedResources": "Yes",
+        "CommitmentCoverage": "Low",
+        "GenAIWorkloadRunning": "Yes",
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High"
+      },
+      "p_overrun": 0.9435,
+      "avoidable_cost": 3716.84,
+      "threshold": 0.0336,
+      "expected_loss": 3506.91,
+      "net_benefit": 3381.91,
+      "review_hours": 2,
+      "flag": true
+    },
+    {
+      "account_id": "A352",
+      "monthly_bill": 61770.84,
+      "evidence": {
+        "TrafficSpike": "No",
+        "AutoscalingMisconfigured": "No",
+        "IdleOrphanedResources": "Yes",
+        "CommitmentCoverage": "High",
+        "GenAIWorkloadRunning": "Yes",
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "Normal"
+      },
+      "p_overrun": 0.5533,
+      "avoidable_cost": 6177.08,
+      "threshold": 0.0202,
+      "expected_loss": 3417.87,
+      "net_benefit": 3292.87,
+      "review_hours": 2,
+      "flag": true
+    },
+    {
+      "account_id": "A089",
+      "monthly_bill": 35322.67,
+      "evidence": {
+        "TrafficSpike": "No",
+        "AutoscalingMisconfigured": "Yes",
+        "IdleOrphanedResources": "No",
+        "CommitmentCoverage": "High",
+        "GenAIWorkloadRunning": "Yes",
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High"
+      },
+      "p_overrun": 0.9641,
+      "avoidable_cost": 3532.27,
+      "threshold": 0.0354,
+      "expected_loss": 3405.38,
+      "net_benefit": 3280.38,
+      "review_hours": 2,
+      "flag": true
+    },
+    {
+      "account_id": "A388",
+      "monthly_bill": 32927.88,
+      "evidence": {
+        "TrafficSpike": "Yes",
+        "AutoscalingMisconfigured": "No",
+        "IdleOrphanedResources": "Yes",
+        "CommitmentCoverage": "High",
+        "GenAIWorkloadRunning": "No",
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High"
+      },
+      "p_overrun": 0.9886,
+      "avoidable_cost": 3292.79,
+      "threshold": 0.038,
+      "expected_loss": 3255.41,
+      "net_benefit": 3130.41,
+      "review_hours": 2,
+      "flag": true
+    },
+    {
+      "account_id": "A211",
+      "monthly_bill": 30820.59,
+      "evidence": {
+        "TrafficSpike": "No",
+        "AutoscalingMisconfigured": "Yes",
+        "IdleOrphanedResources": "Yes",
+        "CommitmentCoverage": "Low",
+        "GenAIWorkloadRunning": "No",
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High"
+      },
+      "p_overrun": 0.995,
+      "avoidable_cost": 3082.06,
+      "threshold": 0.0406,
+      "expected_loss": 3066.57,
+      "net_benefit": 2941.57,
+      "review_hours": 2,
+      "flag": true
+    }
+  ]
+}
