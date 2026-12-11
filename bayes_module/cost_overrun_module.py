@@ -194,8 +194,8 @@ def build_child_cpds():
     cpd_forecast_variance = TabularCPD(
         variable="ForecastVariance",
         variable_card=2,
-        values=[[0.90, 0.80, 0.35, 0.10],   # P(Variance = High) for each column
-                [0.10, 0.20, 0.65, 0.90]],  # P(Variance = Normal) for each column
+        values=[[0.84, 0.75, 0.30, 0.04],   # P(Forecast goes up) for each column
+                [0.16, 0.25, 0.70, 0.96]],  # P(Forecast normal) for each column
         evidence=["MonthlyCostOverrun", "GenAIWorkloadRunning"],
         evidence_card=[2, 2],
         state_names={
