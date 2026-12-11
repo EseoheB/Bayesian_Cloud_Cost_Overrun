@@ -131,7 +131,7 @@ CPTS = {
 # PART 2: Calculate probability of one complete story
 # --------------------------------------------------
 
-def probability_of_story(story):
+def probability_of_story(story, cpts=None):
     """
     Calculate the joint probability of one complete
     network configuration.
@@ -142,6 +142,8 @@ def probability_of_story(story):
     Returns:
         float: Joint probability of the complete story.
     """
+    if cpts is None:
+        cpts = CPTS
 
     probability = 1.0
 
@@ -153,7 +155,7 @@ def probability_of_story(story):
         )
 
         # Look up the probability of the first state.
-        first_state_probability = CPTS[node][parent_values]
+        first_state_probability = cpts[node][parent_values]
 
         # Select the probability matching the node's state.
         if story[node] == NODE_STATES[node][0]:
@@ -171,7 +173,7 @@ def probability_of_story(story):
 # PART 3: Answer a question
 # --------------------------------------------------
 
-def query(target, evidence):
+def query(target, evidence, cpts=None):
     """
     Calculate the probability distribution of a target node
     given observed evidence.
@@ -194,7 +196,7 @@ def query(target, evidence):
 
     
 
-        totals[story[target]] += probability_of_story(story)
+        totals[story[target]] += probability_of_story(story, cpts)
 
     # Normalize the probabilities.
     grand_total = sum(totals.values())
