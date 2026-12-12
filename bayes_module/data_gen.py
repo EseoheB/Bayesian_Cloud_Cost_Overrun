@@ -4,6 +4,14 @@ from pathlib import Path
 
 OUTPUT = Path(__file__).resolve().parent.parent / "data" / "accounts.csv"
 
+# How much each cause adds to the overspend, as a share of the monthly bill.
+# An overrun is an overspend above 0.10.
+EFFECT_TRAFFIC = 0.12
+EFFECT_AUTOSCALING = 0.10
+EFFECT_IDLE = 0.08
+EFFECT_LOW_COVERAGE = 0.04
+EFFECT_GENAI = 0.10
+
 def generate_accounts(n=400):
     rng = random.Random(42)
     accounts = []
@@ -23,11 +31,11 @@ def generate_accounts(n=400):
         # Hidden actual overspend calculation
         overspend = (
             rng.gauss(-0.06, 0.05)
-            + 0.12 * traffic
-            + 0.10 * autoscaling
-            + 0.08 * idle
-            + 0.04 * low_coverage
-            + 0.10 * genai
+            + EFFECT_TRAFFIC * traffic
+            + EFFECT_AUTOSCALING * autoscaling
+            + EFFECT_IDLE * idle
+            + EFFECT_LOW_COVERAGE * low_coverage
+            + EFFECT_GENAI * genai
         )
 
         actual_overrun = "Yes" if overspend > 0.10 else "No"

@@ -169,3 +169,32 @@ def test_true_overspend_agrees_with_the_overrun_flag_and_the_bill(exported):
         assert account["overspend_amount"] == pytest.approx(
             account["overspend_pct"] * account["monthly_bill"], abs=0.01
         )
+
+
+def test_true_saving_only_where_the_cause_is_present(exported):
+    _, truth = exported
+    effects = {"idle": 0.08, "autoscaling": 0.10, "genai": 0.10}
+    for account in truth["accounts"]:
+        assert set(account["true_saving"]) == CAUSE_KEYS
+        for name in CAUSE_KEYS:
+            if account["true_causes"][name]:
+                assert account["true_saving"][name] == pytest.approx(
+                    effects[name] * account["monthly_bill"], abs=0.01
+                )
+            else:
+                assert account["true_saving"][name] == 0.0
+
+
+def test_overrun_after_fixes_is_consistent(exported):
+    _, truth = exported
+    for account in truth["accounts"]:
+        after = account["overrun_after_fixes"]
+        assert set(after) == RISK_KEYS
+        # With no fix, the answer is the real outcome.
+        assert after["none"] == account["actual_overrun"]
+        # Fixing more never creates an overrun.
+        for flag in after.values():
+            assert (not flag) or account["actual_overrun"]
+        # The full set of fixes can only help.
+        if after["none"] is False:
+            assert not any(after.values())

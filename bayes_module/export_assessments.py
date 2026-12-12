@@ -4,7 +4,8 @@ from pathlib import Path
 from bayes_module.assess import assess_account
 from bayes_module.decision import REVIEW_COST, REVIEW_HOURS, OVERRUN_SHARE
 from bayes_module.evaluate import load_accounts, full_evidence, observable_evidence
-from bayes_module.whatif import what_if
+from bayes_module.data_gen import EFFECT_AUTOSCALING, EFFECT_GENAI, EFFECT_IDLE
+from bayes_module.whatif import what_if, fix_combinations, fix_key
 from knowledge_base import CloudKnowledgeBase
 
 DATA_FOLDER = Path(__file__).resolve().parent.parent / "data"
@@ -19,12 +20,23 @@ PLANNER_SOURCE = (
     "left out and the network estimates it."
 )
 
+# Share of the bill that fixing each cause removes from the overspend.
+FIX_EFFECT = {
+    "idle": EFFECT_IDLE,
+    "autoscaling": EFFECT_AUTOSCALING,
+    "genai": EFFECT_GENAI,
+}
+
 TRUTH_NOTE = (
     "For scoring only. The planner must not read this file when "
     "choosing a plan. Join to planner_risks.json by account_id. "
     "overspend_pct is the true overspend as a share of the monthly bill "
     "(an overrun is more than 0.10, negative means below plan). "
-    "overspend_amount is overspend_pct times the monthly bill, in C$."
+    "overspend_amount is overspend_pct times the monthly bill, in C$. "
+    "true_saving is what fixing each cause really removes from the bill in "
+    "C$ (0 if the cause is not present), and savings add up across fixes. "
+    "overrun_after_fixes says whether the account would still overrun "
+    "(overspend above 0.10) after each combination of fixes."
 )
 
 
@@ -42,6 +54,27 @@ def true_causes(account):
         "traffic_spike": states["TrafficSpike"] == "Yes",
         "low_commitment": states["CommitmentCoverage"] == "Low",
     }
+
+
+def true_savings(account, causes):
+    """Real C$ saving of fixing each cause (0 if the cause is not there)."""
+    return {
+        name: round(FIX_EFFECT[name] * account["monthly_bill"], 2)
+        if causes[name] else 0.0
+        for name in FIX_EFFECT
+    }
+
+
+def overrun_after_fixes(account, causes):
+    """Would the account still overrun after each combination of fixes?"""
+    overspend = float(account["overspend_pct"])
+    result = {}
+
+    for chosen in fix_combinations():
+        removed = sum(FIX_EFFECT[name] for name in chosen if causes[name])
+        result[fix_key(chosen)] = bool(overspend - removed > 0.10)
+
+    return result
 
 
 def round_all(values, digits=4):
@@ -139,13 +172,16 @@ def build_truth_file(rows):
     for row in rows:
         account = row["account"]
         overspend_pct = float(account["overspend_pct"])
+        causes = true_causes(account)
         accounts.append({
             "account_id": account["account_id"],
             "monthly_bill": round(account["monthly_bill"], 2),
-            "true_causes": true_causes(account),
+            "true_causes": causes,
             "actual_overrun": is_yes(account["actual_overrun"]),
             "overspend_pct": round(overspend_pct, 6),
             "overspend_amount": round(overspend_pct * account["monthly_bill"], 2),
+            "true_saving": true_savings(account, causes),
+            "overrun_after_fixes": overrun_after_fixes(account, causes),
         })
 
     return {"note": TRUTH_NOTE, "accounts": accounts}
