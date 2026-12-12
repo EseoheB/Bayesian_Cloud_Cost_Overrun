@@ -63,7 +63,7 @@ kb.resource_graph("A001")                # the account's resources and links, fo
 **For Search:** `resource_graph` gives:
 - `nodes`: each resource, with its type, monthly cost and problems found
 - `edges`: links such as `("E-disk-1", "E-vm-1", "attached_to")`
-- `fix_targets`: resources a rule confirmed need fixing
+- `fix_targets`: resources a rule confirmed need fixing. If GenAI is only seen on the bill, the billed service (e.g. `Vertex AI`) is the `cap_genai` target, and it appears as a `billed_service` node linked to the account by a `bills` edge
 - `unchecked`: resources we couldn't check because data was missing
 
 ## Commands
@@ -72,7 +72,7 @@ Run these from the repo root:
 
 | Command | What it does |
 |---|---|
-| `python -m pytest tests/test_knowledge_base.py -v` | Runs the 23 tests |
+| `python -m pytest tests/test_knowledge_base.py -v` | Runs the 26 tests |
 | `python -m knowledge_base.run_pipeline` | KB → BN for all 400 accounts, saves `data/kb_assessments.json` |
 | `python -m knowledge_base.run_pipeline --demo` | The same for demo accounts A to F |
 | `python -m knowledge_base.run_pipeline --demo --explain E` | Shows the reasoning for account E |
@@ -82,7 +82,7 @@ Run these from the repo root:
 
 - On average the KB answers **6.2 of the 7** BN questions per account. The rest are left for the BN.
 - Every answer it gives matches the true values in `accounts.csv`.
-- For demo accounts A to F, its answers are exactly the ones in Isuri's `sample_risks.json`.
+- For demo accounts A to F, its **evidence** is exactly the evidence in Isuri's `sample_risks.json`. (The probabilities in that file are older: they came from the BN's earlier Forecast table.)
 - The BN's review decision with the KB's answers is the same as with complete information for **396 of 400** accounts.
 
 ## Limits of this work
@@ -95,7 +95,7 @@ Run these from the repo root:
 | File | What's inside |
 |---|---|
 | `engine.py` | The rule engine: stores facts, runs the rules, explains answers |
-| `cloud_rules.py` | Our cloud knowledge: limits, resource types, fixes, and the 32 rules |
+| `cloud_rules.py` | Our cloud knowledge: limits, resource types, fixes, and the 34 rules |
 | `kb.py` | Loads the data and gives answers to the other components |
 | `inventory_gen.py` | Makes the data files |
 | `run_pipeline.py` | Runs KB → BN from start to finish |

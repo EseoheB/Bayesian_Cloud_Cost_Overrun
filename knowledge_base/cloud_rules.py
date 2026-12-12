@@ -179,6 +179,10 @@ def rules():
                   [("unchecked", "?a", "fix_autoscaling", "?g")],
                   unless=[("asg_min_size", "?g", "?x")], layer=1,
                   description="Autoscaling group with no configuration data"))
+    R.append(Rule("has_genai_endpoint",
+                  [("is_a", "?r", "genai_service"), ("belongs_to", "?r", "?a")],
+                  [("has_genai_endpoint", "?a")], layer=1,
+                  description="The account has its own GenAI endpoint"))
 
     # ---- Layer 2: move resource problems up to the account ----
     R.append(Rule("account_has_idle",
@@ -193,6 +197,15 @@ def rules():
     R.append(Rule("genai_cap_target",
                   [("is_a", "?r", "genai_service"), ("belongs_to", "?r", "?a")],
                   [("fix_target", "?a", "cap_genai", "?r")], layer=2))
+    # If GenAI is only seen on the bill (no endpoint in the inventory),
+    # the billed GenAI service itself is what cap_genai should limit.
+    R.append(Rule("genai_billed_cap_target",
+                  [("billed_service", "?a", "?s"),
+                   ("service_category", "?s", "genai")],
+                  [("fix_target", "?a", "cap_genai", "?s")],
+                  unless=[("has_genai_endpoint", "?a")], layer=2,
+                  description="Cap the billed GenAI service when there is "
+                              "no endpoint to cap"))
     for check, sources in CHECK_NEEDS.items():
         R.append(Rule(f"check_complete_{check}",
                       [("account", "?a")] +

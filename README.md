@@ -71,5 +71,6 @@ All data is synthetic and reproducible (seed 42).
 | `data/kb_inventory.json` | KB | Raw facts per account (resources, billing, traffic, commitments), no true outcome |
 | `data/kb_assessments.json` | KB → BN | BN result for each account from KB evidence |
 | `data/kb_demo_inventory.json` | KB | Demo accounts A to F |
-| `data/assessments.json`, `data/planning_scenario.json` | BN | BN results on full evidence |
+| `data/planner_risks.json`, `data/assessments.json` | BN | BN results from the KB's evidence, for the planner, and review flags |
+| `data/ground_truth.json` | BN | True causes and outcomes, for scoring plans only |
 

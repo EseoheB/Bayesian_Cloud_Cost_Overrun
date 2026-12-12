@@ -219,3 +219,28 @@ def test_resource_graph_for_search(demo):
     assert "E-asg-1" in g["unchecked"]["fix_autoscaling"]
     assert g["nodes"]["E-disk-old"]["monthly_cost"] > 0
     json.dumps(g)  # must be plain data
+
+
+def test_genai_yes_exactly_when_cap_genai_has_a_target(kb):
+    """Search must always have something to cap when GenAI is running."""
+    for a in kb.accounts():
+        genai_yes = kb.evidence(a).get("GenAIWorkloadRunning") == "Yes"
+        has_target = len(kb.fix_targets(a)["cap_genai"]) > 0
+        assert genai_yes == has_target, a
+
+
+def test_billed_genai_service_is_the_cap_target_when_no_endpoint():
+    kb = _account(billing={"services": ["Vertex AI"], "run_rate_rise_pct": 0,
+                           "forecast_revision_pct": 0})
+    assert kb.fix_targets("X")["cap_genai"] == ["Vertex AI"]
+    g = kb.resource_graph("X")
+    assert g["nodes"]["Vertex AI"]["type"] == "billed_service"
+    assert ("X", "Vertex AI", "bills") in g["edges"]
+
+
+def test_endpoint_is_preferred_over_the_billed_service():
+    kb = _account(connected=["billing", "inventory"],
+                  billing={"services": ["Vertex AI"], "run_rate_rise_pct": 0,
+                           "forecast_revision_pct": 0},
+                  resources=[{"id": "e1", "type": "genai_endpoint"}])
+    assert kb.fix_targets("X")["cap_genai"] == ["e1"]
