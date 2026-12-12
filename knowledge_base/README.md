@@ -1,9 +1,6 @@
 # Knowledge Base
 
 The Knowledge Base reads raw data about each cloud account, uses IF–THEN rules to work out what is going on, and gives the answers to the Bayesian Network and to Search.
-
-## The idea in a picture
-
 ```
 Raw data about an account            Rules                       Answers
 (CPU use, disks, billing, ...)  ──►  IF ... THEN ...   ──►   to the Bayesian Network: evidence
