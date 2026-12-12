@@ -213,6 +213,7 @@ class CloudKnowledgeBase:
 
         nodes       : each resource with its type, cost and problems found
         edges       : links, e.g. ("disk-1", "vm-1", "attached_to")
+                      ("bills" links the account to a billed GenAI service)
         fix_targets : resources a rule confirmed need each fix
         unchecked   : resources we could not check (missing data)
         """
@@ -238,6 +239,16 @@ class CloudKnowledgeBase:
                 "unchecked_for": [fix for fix, ids in unchecked.items() if r in ids],
             }
             edges.append((account_id, r, "contains"))
+
+        # A GenAI service seen only on the bill is not a resource, but it is
+        # still something cap_genai can act on, so it gets its own node.
+        for service in targets["cap_genai"]:
+            if service not in nodes:
+                nodes[service] = {"type": "billed_service", "classes": ["genai_service"],
+                                  "monthly_cost": None, "cpu_avg_14d": None,
+                                  "findings": [], "fix_actions": ["cap_genai"],
+                                  "unchecked_for": []}
+                edges.append((account_id, service, "bills"))
 
         for link in LINKS:
             for _, source, target in self.kb.facts(link):

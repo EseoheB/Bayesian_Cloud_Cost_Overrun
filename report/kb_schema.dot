@@ -1,0 +1,77 @@
+// Knowledge Base schema.
+// Render with:  dot -Tpng -Gdpi=200 report/kb_schema.dot -o report/kb_schema.png
+digraph KB {
+  rankdir=LR;
+  nodesep=0.35; ranksep=0.55;
+  bgcolor="white";
+  node [shape=plain, fontname="Helvetica", fontsize=10];
+  edge [color="#555555", arrowsize=0.8, penwidth=1.3, fontname="Helvetica", fontsize=9];
+
+  types [label=<
+  <table border="1" cellborder="0" cellspacing="0" cellpadding="5" color="#9db4d8" bgcolor="#eef3fb">
+    <tr><td bgcolor="#dbe6f6" colspan="2"><b>1. Types (ontology)</b></td></tr>
+    <tr><td align="left" colspan="2"><b>resource</b></td></tr>
+    <tr><td align="left">  ├ compute_resource</td><td align="left">vm, genai_endpoint</td></tr>
+    <tr><td align="left">  ├ storage_resource</td><td align="left">disk</td></tr>
+    <tr><td align="left">  ├ network_resource</td><td align="left">public_ip, load_balancer</td></tr>
+    <tr><td align="left">  ├ scaling_group</td><td align="left">autoscaling_group</td></tr>
+    <tr><td align="left">  ├ data_resource</td><td align="left">database</td></tr>
+    <tr><td align="left">  └ genai_service</td><td align="left">genai_endpoint</td></tr>
+    <tr><td align="left" colspan="2"><font point-size="9"><i>subclass_of(child, parent); a rule passes is_a up the tree</i></font></td></tr>
+  </table>>];
+
+  facts [label=<
+  <table border="1" cellborder="0" cellspacing="0" cellpadding="4" color="#bbbbbb" bgcolor="#f6f6f6">
+    <tr><td bgcolor="#e6e6e6" colspan="2"><b>2. Given facts (from raw data)</b></td></tr>
+    <tr><td align="left"><b>Account</b></td><td align="left">account(a), monthly_bill(a, C$), connected(a, source)</td></tr>
+    <tr><td align="left"><b>Billing</b></td><td align="left">billed_service(a, s), run_rate_rise_pct(a, x), forecast_revision_pct(a, x)</td></tr>
+    <tr><td align="left"><b>Traffic</b></td><td align="left">request_ratio(a, x)</td></tr>
+    <tr><td align="left"><b>Commitments</b></td><td align="left">commitment_coverage_pct(a, x)</td></tr>
+    <tr><td align="left"><b>Resources</b></td><td align="left">type(r, t), belongs_to(r, a), monthly_cost(r, C$), cpu_avg_14d(r, %)</td></tr>
+    <tr><td align="left"><b>Autoscaling</b></td><td align="left">asg_min_size(g, n), asg_avg_in_use(g, n), asg_scale_in_enabled(g, bool)</td></tr>
+    <tr><td align="left"><b>Links</b></td><td align="left">attached_to(disk, vm), associated_with(ip, vm|lb), member_of(vm, asg), routes_to(lb, asg)</td></tr>
+    <tr><td align="left"><b>Domain</b></td><td align="left">subclass_of(c1, c2), service_category(s, genai), check_needs(check, source)</td></tr>
+  </table>>];
+
+  rules [label=<
+  <table border="1" cellborder="1" cellspacing="0" cellpadding="5" color="#e0b878" bgcolor="#fdf3e4">
+    <tr><td bgcolor="#f6d9a6" border="0"><b>3. Rules (34), forward chaining, layer by layer</b></td></tr>
+    <tr><td port="l0" align="left" bgcolor="#fbe8c8"><b>Layer 0: types and limits</b><br align="left"/>is_a; idle_resource (VM CPU &lt; 5%); misconfigured group<br align="left"/>(min ≥ 2 × in use, or no scale-in); genai_running;<br align="left"/>signal (alert, forecast, traffic, coverage)<br align="left"/></td></tr>
+    <tr><td border="0">▼</td></tr>
+    <tr><td align="left" bgcolor="#fbe8c8"><b>Layer 1: something is missing (UNLESS)</b><br align="left"/>idle_resource: disk attached to nothing, IP used by nothing;<br align="left"/>unchecked: VM or group with no data; has_genai_endpoint<br align="left"/></td></tr>
+    <tr><td border="0">▼</td></tr>
+    <tr><td port="l2" align="left" bgcolor="#fbe8c8"><b>Layer 2: roll up to the account</b><br align="left"/>has_idle, has_misconfigured_asg, check_complete(a, check),<br align="left"/>fix_target(a, fix, r)<br align="left"/></td></tr>
+    <tr><td border="0">▼</td></tr>
+    <tr><td port="l3" align="left" bgcolor="#fbe8c8"><b>Layer 3: BN evidence</b><br align="left"/>evidence(a, node, state); "No" only if check_complete,<br align="left"/>otherwise the node is left out for the BN to estimate<br align="left"/></td></tr>
+  </table>>];
+
+  bn [label=<
+  <table border="1" cellborder="0" cellspacing="0" cellpadding="6" color="#8cc79a" bgcolor="#eaf6ec">
+    <tr><td bgcolor="#d3efd9"><b>Bayesian Network</b></td></tr>
+    <tr><td align="left">kb.evidence(a) → assess_account(...)</td></tr>
+  </table>>];
+
+  search [label=<
+  <table border="1" cellborder="0" cellspacing="0" cellpadding="6" color="#8cc79a" bgcolor="#eaf6ec">
+    <tr><td bgcolor="#d3efd9"><b>Search</b></td></tr>
+    <tr><td align="left">kb.resource_graph(a), kb.fix_targets(a)</td></tr>
+  </table>>];
+
+  report [label=<
+  <table border="1" cellborder="0" cellspacing="0" cellpadding="6" color="#8cc79a" bgcolor="#eaf6ec">
+    <tr><td bgcolor="#d3efd9"><b>Report and demo</b></td></tr>
+    <tr><td align="left">kb.explain(a): proof tree</td></tr>
+  </table>>];
+
+  { rank=same; types; facts; }
+  types -> facts [style=invis];
+  types -> rules:l0:w [label="classes"];
+  facts -> rules:l0:w [label="facts"];
+  rules:l3:e -> bn:w [label=" evidence"];
+  rules:l2:e -> search:w [label=" fix targets"];
+  rules:l3:e -> report:w [style=dashed, label=" why"];
+
+  title [shape=plaintext, label="4. What the KB passes on", fontsize=11, fontname="Helvetica-Bold"];
+  { rank=same; title; bn; search; report; }
+  title -> search [style=invis]; search -> bn [style=invis]; bn -> report [style=invis];
+}
