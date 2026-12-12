@@ -73,6 +73,3 @@ All data is synthetic and reproducible (seed 42).
 | `data/kb_demo_inventory.json` | KB | Demo accounts A to F |
 | `data/assessments.json`, `data/planning_scenario.json` | BN | BN results on full evidence |
 
-## Report
-
-The technical report is assembled in [`report/`](report/README.md), one file per section.
