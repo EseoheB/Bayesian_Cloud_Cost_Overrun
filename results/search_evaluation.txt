@@ -1,0 +1,39 @@
+Search evaluation: 477 fix problems from the 400 synthetic accounts
+
+1. Checks
+   A*, A*-h1 and UCS costs are equal:      477 of 477
+   h(start) <= optimal cost (admissible):  477 of 477
+   BFS plan costs more minutes than A*:    122 of 477
+      extra minutes when it does: mean 2.5, max 3
+
+2. Mean per problem
+   Group                       n      A* exp    A* min A*-h1 exp A*-h1 min   UCS exp   UCS min   BFS exp   BFS min   A* ms  UCS ms
+   All problems              477         3.7      11.2       4.6      11.2       7.3      11.2       5.4      11.8   0.012   0.018
+     cap_genai               194         2.0       6.0       2.0       6.0       2.0       6.0       2.0       6.0   0.004   0.002
+     fix_autoscaling         133         2.7      11.5       2.7      11.5       2.9      11.5       2.9      12.9   0.006   0.003
+     remove_idle             150         6.7      17.7       9.6      17.7      18.1      17.7      11.9      18.5   0.028   0.052
+     1-2 goal facts          382         2.4       8.7       2.5       8.7       2.6       8.7       2.6       9.3   0.005   0.003
+     3-5 goal facts           70         8.4      21.0      10.6      21.0      14.9      21.0      11.6      21.8   0.031   0.031
+     6+ goal facts            25         9.2      21.6      20.4      21.6      57.8      21.6      31.1      22.4   0.064   0.217
+   exp = nodes expanded, min = path cost in engineer minutes
+   A* uses the grouped heuristic h2; A*-h1 uses one rate for all resources
+
+3. The ten largest problems
+   Account  Fix               Goal  A* exp  UCS exp  BFS exp  A* min  BFS min
+   A028     remove_idle          8      18      163       78      30       32
+   A047     remove_idle          8      18      163       78      30       32
+   A135     remove_idle          8      18      163       78      30       32
+   A287     remove_idle          8      18      163       78      30       32
+   A370     remove_idle          8      18      163       78      30       32
+   A276     remove_idle          7      16      112       62      30       32
+   A157     remove_idle          6      26       74       48      30       32
+   A311     remove_idle          6      26       74       48      30       32
+   A352     remove_idle          6      26       74       48      30       32
+   A395     remove_idle          7      10       74       24      27       29
+
+Total nodes expanded: A* 1746, A*-h1 2188, UCS 3494, BFS 2569  (A* expands 50% fewer than UCS)
+
+4. Scaling test (made-up accounts, remove_idle, n of each problem resource)
+     n  Goal     A* exp  A*-h1 exp    UCS exp    BFS exp      A* ms   A*-h1 ms     UCS ms     BFS ms  A* min  BFS min
+     1     5         65         83         92         78        0.4        0.4        0.3        0.2      38       40
+     2    10       6865       8068       9081       2511       67.8       73.7       74.5       15.1      70       70
