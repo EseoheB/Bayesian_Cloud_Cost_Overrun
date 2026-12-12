@@ -1,18 +1,13 @@
 # Knowledge Base
 
-## In one sentence
-
 The Knowledge Base reads raw data about each cloud account, uses IF–THEN rules to work out what is going on, and gives the answers to the Bayesian Network and to Search.
-
-## The idea in a picture
-
 ```
 Raw data about an account            Rules                       Answers
 (CPU use, disks, billing, ...)  ──►  IF ... THEN ...   ──►   to the Bayesian Network: evidence
                                                             to Search: which resources to fix
 ```
 
-## A simple example
+## A example
 
 Account E has a disk that is not attached to anything.
 
@@ -28,7 +23,7 @@ The KB can print this reasoning for any account:
 python -m knowledge_base.run_pipeline --demo --explain E
 ```
 
-## The rules in plain words
+## The rules
 
 | What the BN needs | We say Yes when... | We say No when... |
 |---|---|---|
@@ -48,7 +43,7 @@ If we have no CPU data for an account, we can't say it has *no* idle machines. W
 
 So the KB only says **No** when it had all the data the check needs. If data is missing, it **leaves the node out**, and the Bayesian Network estimates it. This way the KB never gives the BN wrong information.
 
-## How to use it (for teammates)
+## How to use it
 
 ```python
 from knowledge_base import CloudKnowledgeBase
@@ -65,7 +60,7 @@ kb.fix_targets("A001")                   # {"remove_idle": [...], "fix_autoscali
 kb.resource_graph("A001")                # the account's resources and links, for Search
 ```
 
-**For Search (Qiduo):** `resource_graph` gives:
+**For Search:** `resource_graph` gives:
 - `nodes`: each resource, with its type, monthly cost and problems found
 - `edges`: links such as `("E-disk-1", "E-vm-1", "attached_to")`
 - `fix_targets`: resources a rule confirmed need fixing
