@@ -1,0 +1,168 @@
+{
+  "source": "Stand-in for the BN output. Generated from the teammate's v1 CPT values; numbers will change when the BN is updated.",
+  "accounts": [
+    {
+      "account_id": "A",
+      "monthly_bill": 20000,
+      "evidence": {
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High",
+        "GenAIWorkloadRunning": "Yes"
+      },
+      "p_overrun": 0.945,
+      "avoidable_cost": 2000.0,
+      "expected_loss": 1890.0,
+      "p_causes": {
+        "idle": 0.4387,
+        "autoscaling": 0.3302,
+        "genai": 1.0
+      },
+      "risk_after_fixes": {
+        "none": 0.945,
+        "idle": 0.8755,
+        "autoscaling": 0.8028,
+        "genai": 0.6786,
+        "idle+autoscaling": 0.7268,
+        "idle+genai": 0.6026,
+        "autoscaling+genai": 0.5097,
+        "idle+autoscaling+genai": 0.4303
+      }
+    },
+    {
+      "account_id": "B",
+      "monthly_bill": 3000,
+      "evidence": {
+        "CostAnomalyAlert": "Not_Fired",
+        "ForecastVariance": "Normal",
+        "GenAIWorkloadRunning": "No"
+      },
+      "p_overrun": 0.0316,
+      "avoidable_cost": 300.0,
+      "expected_loss": 9.47,
+      "p_causes": {
+        "idle": 0.3605,
+        "autoscaling": 0.1601,
+        "genai": 0.0
+      },
+      "risk_after_fixes": {
+        "none": 0.0316,
+        "idle": 0.0278,
+        "autoscaling": 0.0267,
+        "genai": 0.0316,
+        "idle+autoscaling": 0.0228,
+        "idle+genai": 0.0278,
+        "autoscaling+genai": 0.0267,
+        "idle+autoscaling+genai": 0.0228
+      }
+    },
+    {
+      "account_id": "C",
+      "monthly_bill": 12000,
+      "evidence": {
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "Normal",
+        "GenAIWorkloadRunning": "No"
+      },
+      "p_overrun": 0.425,
+      "avoidable_cost": 1200.0,
+      "expected_loss": 509.94,
+      "p_causes": {
+        "idle": 0.4046,
+        "autoscaling": 0.2604,
+        "genai": 0.0
+      },
+      "risk_after_fixes": {
+        "none": 0.425,
+        "idle": 0.3762,
+        "autoscaling": 0.3335,
+        "genai": 0.425,
+        "idle+autoscaling": 0.2831,
+        "idle+genai": 0.3762,
+        "autoscaling+genai": 0.3335,
+        "idle+autoscaling+genai": 0.2831
+      }
+    },
+    {
+      "account_id": "D",
+      "monthly_bill": 45000,
+      "evidence": {
+        "CostAnomalyAlert": "Not_Fired",
+        "ForecastVariance": "High",
+        "GenAIWorkloadRunning": "Yes"
+      },
+      "p_overrun": 0.4312,
+      "avoidable_cost": 4500.0,
+      "expected_loss": 1940.28,
+      "p_causes": {
+        "idle": 0.3876,
+        "autoscaling": 0.2242,
+        "genai": 1.0
+      },
+      "risk_after_fixes": {
+        "none": 0.4312,
+        "idle": 0.3994,
+        "autoscaling": 0.3828,
+        "genai": 0.2936,
+        "idle+autoscaling": 0.349,
+        "idle+genai": 0.2595,
+        "autoscaling+genai": 0.2364,
+        "idle+autoscaling+genai": 0.2012
+      }
+    },
+    {
+      "account_id": "E",
+      "monthly_bill": 8000,
+      "evidence": {
+        "CostAnomalyAlert": "Fired",
+        "ForecastVariance": "High",
+        "GenAIWorkloadRunning": "No",
+        "IdleOrphanedResources": "Yes"
+      },
+      "p_overrun": 0.9722,
+      "avoidable_cost": 800.0,
+      "expected_loss": 777.76,
+      "p_causes": {
+        "idle": 1.0,
+        "autoscaling": 0.3737,
+        "genai": 0.0
+      },
+      "risk_after_fixes": {
+        "none": 0.9722,
+        "idle": 0.7635,
+        "autoscaling": 0.7451,
+        "genai": 0.9722,
+        "idle+autoscaling": 0.5258,
+        "idle+genai": 0.7635,
+        "autoscaling+genai": 0.7451,
+        "idle+autoscaling+genai": 0.5258
+      }
+    },
+    {
+      "account_id": "F",
+      "monthly_bill": 30000,
+      "evidence": {
+        "CostAnomalyAlert": "Not_Fired",
+        "ForecastVariance": "Normal",
+        "GenAIWorkloadRunning": "Yes"
+      },
+      "p_overrun": 0.0434,
+      "avoidable_cost": 3000.0,
+      "expected_loss": 130.15,
+      "p_causes": {
+        "idle": 0.349,
+        "autoscaling": 0.1442,
+        "genai": 1.0
+      },
+      "risk_after_fixes": {
+        "none": 0.0434,
+        "idle": 0.0402,
+        "autoscaling": 0.04,
+        "genai": 0.0281,
+        "idle+autoscaling": 0.0366,
+        "idle+genai": 0.0248,
+        "autoscaling+genai": 0.0241,
+        "idle+autoscaling+genai": 0.0207
+      }
+    }
+  ]
+}
