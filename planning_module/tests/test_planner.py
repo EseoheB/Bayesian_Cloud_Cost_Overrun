@@ -9,6 +9,7 @@ import pytest
 
 MODULE_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(MODULE_DIR))
+sys.path.append(str(MODULE_DIR.parent))      # repo root: knowledge_base and run_system
 
 from baseline import blind_risks, final_state                     # noqa: E402
 from contracts import AccountRisk                                 # noqa: E402
@@ -153,3 +154,28 @@ def test_planner_runs_on_real_bn_output():
     assert score > 0
     assert sum(step.hours_used for step in plan) <= 10
     assert sum(step.cost for step in plan) <= 500
+
+
+# ---------- Hand-off 2: planner -> Search (through the Knowledge Base) ----------
+
+@pytest.fixture(scope="module")
+def kb():
+    """Load the Knowledge Base once for these tests."""
+    from knowledge_base import CloudKnowledgeBase
+    return CloudKnowledgeBase.from_file()
+
+
+@pytest.mark.parametrize("hours", [6, 10, 14])
+def test_every_fix_step_reaches_search(kb, hours):
+    """Every fix step gives Search a confirmed target or an unchecked resource to act on."""
+    from run_system import search_handoff
+
+    plan, _, _ = make_plan(load_risks(BN_DATA), hours, 500)
+    handoff = search_handoff(kb, plan)
+    fix_steps = [step for step in plan if step.action != "review_account"]
+
+    assert len(handoff) == len(fix_steps)               # one hand-off entry per fix step
+    for item, step in zip(handoff, fix_steps):
+        assert item["account_id"] == step.account_id
+        assert item["action"] == step.action
+        assert item["targets"] or item["unchecked"], f"nothing for Search to act on: {item}"
