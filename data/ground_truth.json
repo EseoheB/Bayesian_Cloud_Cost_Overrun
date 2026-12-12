@@ -1,5 +1,5 @@
 {
-  "note": "For scoring only. The planner must not read this file when choosing a plan. Join to planner_risks.json by account_id.",
+  "note": "For scoring only. The planner must not read this file when choosing a plan. Join to planner_risks.json by account_id. overspend_pct is the true overspend as a share of the monthly bill (an overrun is more than 0.10, negative means below plan). overspend_amount is overspend_pct times the monthly bill, in C$.",
   "accounts": [
     {
       "account_id": "A161",
@@ -11,7 +11,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.245565,
+      "overspend_amount": 24556.5
     },
     {
       "account_id": "A058",
@@ -23,7 +25,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.14366,
+      "overspend_amount": 14366.0
     },
     {
       "account_id": "A218",
@@ -35,7 +39,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.358629,
+      "overspend_amount": 25589.12
     },
     {
       "account_id": "A235",
@@ -47,7 +53,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.161971,
+      "overspend_amount": 10662.42
     },
     {
       "account_id": "A222",
@@ -59,7 +67,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.343643,
+      "overspend_amount": 17931.67
     },
     {
       "account_id": "A372",
@@ -71,7 +81,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.141144,
+      "overspend_amount": 7045.06
     },
     {
       "account_id": "A187",
@@ -83,7 +95,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.214277,
+      "overspend_amount": 9808.35
     },
     {
       "account_id": "A034",
@@ -95,7 +109,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.114094,
+      "overspend_amount": 4895.77
     },
     {
       "account_id": "A243",
@@ -107,7 +123,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.169516,
+      "overspend_amount": 7071.02
     },
     {
       "account_id": "A352",
@@ -119,7 +137,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.094945,
+      "overspend_amount": 5864.83
     },
     {
       "account_id": "A317",
@@ -131,7 +151,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.178769,
+      "overspend_amount": 6699.32
     },
     {
       "account_id": "A004",
@@ -143,7 +165,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.129798,
+      "overspend_amount": 4824.39
     },
     {
       "account_id": "A089",
@@ -155,7 +179,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.172975,
+      "overspend_amount": 6109.94
     },
     {
       "account_id": "A388",
@@ -167,7 +193,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.195382,
+      "overspend_amount": 6433.52
     },
     {
       "account_id": "A211",
@@ -179,7 +207,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.126657,
+      "overspend_amount": 3903.64
     },
     {
       "account_id": "A077",
@@ -191,7 +221,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.236992,
+      "overspend_amount": 7180.1
     },
     {
       "account_id": "A272",
@@ -203,7 +235,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.167661,
+      "overspend_amount": 5144.99
     },
     {
       "account_id": "A051",
@@ -215,7 +249,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.192835,
+      "overspend_amount": 5834.16
     },
     {
       "account_id": "A339",
@@ -227,7 +263,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.254559,
+      "overspend_amount": 7131.7
     },
     {
       "account_id": "A193",
@@ -239,7 +277,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.270497,
+      "overspend_amount": 7471.7
     },
     {
       "account_id": "A091",
@@ -251,7 +291,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.229806,
+      "overspend_amount": 6111.73
     },
     {
       "account_id": "A180",
@@ -263,7 +305,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.113186,
+      "overspend_amount": 3110.87
     },
     {
       "account_id": "A325",
@@ -275,7 +319,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.120201,
+      "overspend_amount": 3197.4
     },
     {
       "account_id": "A012",
@@ -287,7 +333,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.18792,
+      "overspend_amount": 5039.59
     },
     {
       "account_id": "A378",
@@ -299,7 +347,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.148624,
+      "overspend_amount": 3695.21
     },
     {
       "account_id": "A190",
@@ -311,7 +361,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.158914,
+      "overspend_amount": 4160.79
     },
     {
       "account_id": "A031",
@@ -323,7 +375,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.0961,
+      "overspend_amount": 4794.28
     },
     {
       "account_id": "A100",
@@ -335,7 +389,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.164362,
+      "overspend_amount": 4158.48
     },
     {
       "account_id": "A028",
@@ -347,7 +403,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.31042,
+      "overspend_amount": 7711.03
     },
     {
       "account_id": "A249",
@@ -359,7 +417,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.1088,
+      "overspend_amount": 2993.71
     },
     {
       "account_id": "A261",
@@ -371,7 +431,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.182135,
+      "overspend_amount": 4177.52
     },
     {
       "account_id": "A201",
@@ -383,7 +445,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.122541,
+      "overspend_amount": 2729.2
     },
     {
       "account_id": "A010",
@@ -395,7 +459,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.11949,
+      "overspend_amount": 2672.88
     },
     {
       "account_id": "A007",
@@ -407,7 +473,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.08136,
+      "overspend_amount": 1880.05
     },
     {
       "account_id": "A157",
@@ -419,7 +487,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.225986,
+      "overspend_amount": 5092.27
     },
     {
       "account_id": "A025",
@@ -431,7 +501,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.238962,
+      "overspend_amount": 5157.89
     },
     {
       "account_id": "A225",
@@ -443,7 +515,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.130335,
+      "overspend_amount": 2760.3
     },
     {
       "account_id": "A341",
@@ -455,7 +529,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.155921,
+      "overspend_amount": 3519.72
     },
     {
       "account_id": "A219",
@@ -467,7 +543,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.141877,
+      "overspend_amount": 5036.59
     },
     {
       "account_id": "A294",
@@ -479,7 +557,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.227733,
+      "overspend_amount": 4994.49
     },
     {
       "account_id": "A266",
@@ -491,7 +571,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.161812,
+      "overspend_amount": 3296.26
     },
     {
       "account_id": "A358",
@@ -503,7 +585,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.204827,
+      "overspend_amount": 4258.77
     },
     {
       "account_id": "A302",
@@ -515,7 +599,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.089337,
+      "overspend_amount": 1743.88
     },
     {
       "account_id": "A121",
@@ -527,7 +613,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.200994,
+      "overspend_amount": 4112.9
     },
     {
       "account_id": "A244",
@@ -539,7 +627,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.156067,
+      "overspend_amount": 3095.32
     },
     {
       "account_id": "A301",
@@ -551,7 +641,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.115576,
+      "overspend_amount": 2172.59
     },
     {
       "account_id": "A009",
@@ -563,7 +655,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.157864,
+      "overspend_amount": 2863.77
     },
     {
       "account_id": "A082",
@@ -575,7 +669,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.185428,
+      "overspend_amount": 3302.48
     },
     {
       "account_id": "A003",
@@ -587,7 +683,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.152128,
+      "overspend_amount": 4363.63
     },
     {
       "account_id": "A233",
@@ -599,7 +697,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.203834,
+      "overspend_amount": 3568.87
     },
     {
       "account_id": "A206",
@@ -611,7 +711,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.113737,
+      "overspend_amount": 3195.6
     },
     {
       "account_id": "A047",
@@ -623,7 +725,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.143927,
+      "overspend_amount": 2188.01
     },
     {
       "account_id": "A006",
@@ -635,7 +739,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.183725,
+      "overspend_amount": 2961.84
     },
     {
       "account_id": "A264",
@@ -647,7 +753,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.019566,
+      "overspend_amount": 462.92
     },
     {
       "account_id": "A118",
@@ -659,7 +767,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.128329,
+      "overspend_amount": 1995.55
     },
     {
       "account_id": "A129",
@@ -671,7 +781,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.266072,
+      "overspend_amount": 3954.27
     },
     {
       "account_id": "A214",
@@ -683,7 +795,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.26329,
+      "overspend_amount": 3932.98
     },
     {
       "account_id": "A160",
@@ -695,7 +809,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.085835,
+      "overspend_amount": 2921.21
     },
     {
       "account_id": "A188",
@@ -707,7 +823,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.257939,
+      "overspend_amount": 3740.29
     },
     {
       "account_id": "A362",
@@ -719,7 +837,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.092626,
+      "overspend_amount": 1373.86
     },
     {
       "account_id": "A014",
@@ -731,7 +851,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.115876,
+      "overspend_amount": 1598.46
     },
     {
       "account_id": "A124",
@@ -743,7 +865,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.104027,
+      "overspend_amount": 2929.55
     },
     {
       "account_id": "A087",
@@ -755,7 +879,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.117756,
+      "overspend_amount": 3449.27
     },
     {
       "account_id": "A110",
@@ -767,7 +893,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.251574,
+      "overspend_amount": 3538.65
     },
     {
       "account_id": "A037",
@@ -779,7 +907,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.134739,
+      "overspend_amount": 1874.63
     },
     {
       "account_id": "A365",
@@ -791,7 +921,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.115107,
+      "overspend_amount": 2383.78
     },
     {
       "account_id": "A313",
@@ -803,7 +935,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.192781,
+      "overspend_amount": 2703.55
     },
     {
       "account_id": "A029",
@@ -815,7 +949,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.175501,
+      "overspend_amount": 2429.7
     },
     {
       "account_id": "A269",
@@ -827,7 +963,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.217675,
+      "overspend_amount": 2927.66
     },
     {
       "account_id": "A350",
@@ -839,7 +977,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.263978,
+      "overspend_amount": 3540.08
     },
     {
       "account_id": "A337",
@@ -851,7 +991,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.1512,
+      "overspend_amount": 1898.19
     },
     {
       "account_id": "A343",
@@ -863,7 +1005,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.092964,
+      "overspend_amount": 2086.51
     },
     {
       "account_id": "A321",
@@ -875,7 +1019,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.249721,
+      "overspend_amount": 3198.24
     },
     {
       "account_id": "A040",
@@ -887,7 +1033,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.175386,
+      "overspend_amount": 2240.02
     },
     {
       "account_id": "A389",
@@ -899,7 +1047,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.155457,
+      "overspend_amount": 1864.69
     },
     {
       "account_id": "A052",
@@ -911,7 +1061,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.25146,
+      "overspend_amount": 3073.92
     },
     {
       "account_id": "A371",
@@ -923,7 +1075,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.156356,
+      "overspend_amount": 2014.93
     },
     {
       "account_id": "A228",
@@ -935,7 +1089,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.175586,
+      "overspend_amount": 2111.76
     },
     {
       "account_id": "A024",
@@ -947,7 +1103,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.241982,
+      "overspend_amount": 2753.23
     },
     {
       "account_id": "A056",
@@ -959,7 +1117,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.137743,
+      "overspend_amount": 1584.21
     },
     {
       "account_id": "A143",
@@ -971,7 +1131,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.163184,
+      "overspend_amount": 1843.64
     },
     {
       "account_id": "A090",
@@ -983,7 +1145,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.243873,
+      "overspend_amount": 2863.44
     },
     {
       "account_id": "A312",
@@ -995,7 +1159,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.260315,
+      "overspend_amount": 2949.5
     },
     {
       "account_id": "A162",
@@ -1007,7 +1173,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.076803,
+      "overspend_amount": 1493.36
     },
     {
       "account_id": "A251",
@@ -1019,7 +1187,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.13744,
+      "overspend_amount": 1671.92
     },
     {
       "account_id": "A036",
@@ -1031,7 +1201,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.195161,
+      "overspend_amount": 2109.44
     },
     {
       "account_id": "A148",
@@ -1043,7 +1215,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.20355,
+      "overspend_amount": 2067.28
     },
     {
       "account_id": "A286",
@@ -1055,7 +1229,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.205546,
+      "overspend_amount": 2108.89
     },
     {
       "account_id": "A017",
@@ -1067,7 +1243,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.119086,
+      "overspend_amount": 2248.16
     },
     {
       "account_id": "A295",
@@ -1079,7 +1257,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.209336,
+      "overspend_amount": 2197.88
     },
     {
       "account_id": "A213",
@@ -1091,7 +1271,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.06246,
+      "overspend_amount": 1185.69
     },
     {
       "account_id": "A153",
@@ -1103,7 +1285,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.193558,
+      "overspend_amount": 1989.18
     },
     {
       "account_id": "A104",
@@ -1115,7 +1299,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.22396,
+      "overspend_amount": 2156.64
     },
     {
       "account_id": "A374",
@@ -1127,7 +1313,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.177826,
+      "overspend_amount": 1778.14
     },
     {
       "account_id": "A192",
@@ -1139,7 +1327,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.153537,
+      "overspend_amount": 1402.83
     },
     {
       "account_id": "A105",
@@ -1151,7 +1341,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.067154,
+      "overspend_amount": 1066.8
     },
     {
       "account_id": "A115",
@@ -1163,7 +1355,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.302429,
+      "overspend_amount": 2728.79
     },
     {
       "account_id": "A182",
@@ -1175,7 +1369,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.110804,
+      "overspend_amount": 1093.43
     },
     {
       "account_id": "A151",
@@ -1187,7 +1383,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.194224,
+      "overspend_amount": 2658.23
     },
     {
       "account_id": "A370",
@@ -1199,7 +1397,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.217212,
+      "overspend_amount": 1986.68
     },
     {
       "account_id": "A135",
@@ -1211,7 +1411,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.201847,
+      "overspend_amount": 1854.0
     },
     {
       "account_id": "A279",
@@ -1223,7 +1425,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.24214,
+      "overspend_amount": 2123.38
     },
     {
       "account_id": "A086",
@@ -1235,7 +1439,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.245077,
+      "overspend_amount": 2144.97
     },
     {
       "account_id": "A084",
@@ -1247,7 +1453,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.344111,
+      "overspend_amount": 2883.68
     },
     {
       "account_id": "A185",
@@ -1259,7 +1467,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.121064,
+      "overspend_amount": 1044.26
     },
     {
       "account_id": "A023",
@@ -1271,7 +1481,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.079297,
+      "overspend_amount": 1040.07
     },
     {
       "account_id": "A265",
@@ -1283,7 +1495,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.091511,
+      "overspend_amount": 746.49
     },
     {
       "account_id": "A308",
@@ -1295,7 +1509,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.101398,
+      "overspend_amount": 812.97
     },
     {
       "account_id": "A351",
@@ -1307,7 +1523,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.147597,
+      "overspend_amount": 1174.57
     },
     {
       "account_id": "A098",
@@ -1319,7 +1537,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.09528,
+      "overspend_amount": 829.71
     },
     {
       "account_id": "A207",
@@ -1331,7 +1551,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.179654,
+      "overspend_amount": 2523.73
     },
     {
       "account_id": "A080",
@@ -1343,7 +1565,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.187395,
+      "overspend_amount": 1507.4
     },
     {
       "account_id": "A075",
@@ -1355,7 +1579,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.16972,
+      "overspend_amount": 1267.7
     },
     {
       "account_id": "A176",
@@ -1367,7 +1593,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.261401,
+      "overspend_amount": 1923.91
     },
     {
       "account_id": "A008",
@@ -1379,7 +1607,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.229767,
+      "overspend_amount": 2311.13
     },
     {
       "account_id": "A260",
@@ -1391,7 +1621,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.123738,
+      "overspend_amount": 881.2
     },
     {
       "account_id": "A366",
@@ -1403,7 +1635,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.159467,
+      "overspend_amount": 1171.17
     },
     {
       "account_id": "A061",
@@ -1415,7 +1649,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.139822,
+      "overspend_amount": 1008.25
     },
     {
       "account_id": "A223",
@@ -1427,7 +1663,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.133919,
+      "overspend_amount": 1012.33
     },
     {
       "account_id": "A344",
@@ -1439,7 +1677,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.182193,
+      "overspend_amount": 1322.39
     },
     {
       "account_id": "A033",
@@ -1451,7 +1691,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.183321,
+      "overspend_amount": 1269.88
     },
     {
       "account_id": "A290",
@@ -1463,7 +1705,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.233298,
+      "overspend_amount": 1657.05
     },
     {
       "account_id": "A030",
@@ -1475,7 +1719,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.118209,
+      "overspend_amount": 798.38
     },
     {
       "account_id": "A159",
@@ -1487,7 +1733,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.377568,
+      "overspend_amount": 2513.52
     },
     {
       "account_id": "A359",
@@ -1499,7 +1747,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.144667,
+      "overspend_amount": 954.82
     },
     {
       "account_id": "A049",
@@ -1511,7 +1761,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.272062,
+      "overspend_amount": 1740.25
     },
     {
       "account_id": "A349",
@@ -1523,7 +1775,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.118547,
+      "overspend_amount": 764.34
     },
     {
       "account_id": "A184",
@@ -1535,7 +1789,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.11939,
+      "overspend_amount": 1865.04
     },
     {
       "account_id": "A381",
@@ -1547,7 +1803,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.11704,
+      "overspend_amount": 1061.81
     },
     {
       "account_id": "A203",
@@ -1559,7 +1817,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.192235,
+      "overspend_amount": 1825.62
     },
     {
       "account_id": "A391",
@@ -1571,7 +1831,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.191094,
+      "overspend_amount": 1157.76
     },
     {
       "account_id": "A227",
@@ -1583,7 +1845,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.065256,
+      "overspend_amount": 400.61
     },
     {
       "account_id": "A064",
@@ -1595,7 +1859,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.109986,
+      "overspend_amount": 638.38
     },
     {
       "account_id": "A376",
@@ -1607,7 +1873,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.034909,
+      "overspend_amount": 204.26
     },
     {
       "account_id": "A088",
@@ -1619,7 +1887,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.166641,
+      "overspend_amount": 958.54
     },
     {
       "account_id": "A335",
@@ -1631,7 +1901,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.136001,
+      "overspend_amount": 810.78
     },
     {
       "account_id": "A248",
@@ -1643,7 +1915,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.138327,
+      "overspend_amount": 826.81
     },
     {
       "account_id": "A354",
@@ -1655,7 +1929,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.234628,
+      "overspend_amount": 1303.64
     },
     {
       "account_id": "A226",
@@ -1667,7 +1943,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.1914,
+      "overspend_amount": 1085.49
     },
     {
       "account_id": "A081",
@@ -1679,7 +1957,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.137602,
+      "overspend_amount": 765.05
     },
     {
       "account_id": "A220",
@@ -1691,7 +1971,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.091261,
+      "overspend_amount": 521.14
     },
     {
       "account_id": "A280",
@@ -1703,7 +1985,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.105381,
+      "overspend_amount": 570.53
     },
     {
       "account_id": "A054",
@@ -1715,7 +1999,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.331295,
+      "overspend_amount": 1727.38
     },
     {
       "account_id": "A327",
@@ -1727,7 +2013,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.182412,
+      "overspend_amount": 981.55
     },
     {
       "account_id": "A041",
@@ -1739,7 +2027,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.114161,
+      "overspend_amount": 744.9
     },
     {
       "account_id": "A177",
@@ -1751,7 +2041,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.084524,
+      "overspend_amount": 538.26
     },
     {
       "account_id": "A268",
@@ -1763,7 +2055,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.100603,
+      "overspend_amount": 530.82
     },
     {
       "account_id": "A196",
@@ -1775,7 +2069,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.177684,
+      "overspend_amount": 871.47
     },
     {
       "account_id": "A186",
@@ -1787,7 +2083,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.089935,
+      "overspend_amount": 522.22
     },
     {
       "account_id": "A032",
@@ -1799,7 +2097,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.095143,
+      "overspend_amount": 1004.88
     },
     {
       "account_id": "A174",
@@ -1811,7 +2111,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.161271,
+      "overspend_amount": 789.2
     },
     {
       "account_id": "A122",
@@ -1823,7 +2125,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.208177,
+      "overspend_amount": 992.11
     },
     {
       "account_id": "A079",
@@ -1835,7 +2139,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.066672,
+      "overspend_amount": 460.77
     },
     {
       "account_id": "A318",
@@ -1847,7 +2153,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.114633,
+      "overspend_amount": 1300.46
     },
     {
       "account_id": "A303",
@@ -1859,7 +2167,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.16085,
+      "overspend_amount": 773.7
     },
     {
       "account_id": "A050",
@@ -1871,7 +2181,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.333712,
+      "overspend_amount": 1536.37
     },
     {
       "account_id": "A200",
@@ -1883,7 +2195,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.123957,
+      "overspend_amount": 571.54
     },
     {
       "account_id": "A142",
@@ -1895,7 +2209,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.204434,
+      "overspend_amount": 983.0
     },
     {
       "account_id": "A013",
@@ -1907,7 +2223,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.135501,
+      "overspend_amount": 630.48
     },
     {
       "account_id": "A273",
@@ -1919,7 +2237,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.116665,
+      "overspend_amount": 522.24
     },
     {
       "account_id": "A125",
@@ -1931,7 +2251,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.09204,
+      "overspend_amount": 715.53
     },
     {
       "account_id": "A150",
@@ -1943,7 +2265,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.198669,
+      "overspend_amount": 864.99
     },
     {
       "account_id": "A292",
@@ -1955,7 +2279,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.131274,
+      "overspend_amount": 578.57
     },
     {
       "account_id": "A357",
@@ -1967,7 +2293,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.127999,
+      "overspend_amount": 523.25
     },
     {
       "account_id": "A329",
@@ -1979,7 +2307,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.084303,
+      "overspend_amount": 452.6
     },
     {
       "account_id": "A373",
@@ -1991,7 +2321,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.225454,
+      "overspend_amount": 924.82
     },
     {
       "account_id": "A356",
@@ -2003,7 +2335,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.098626,
+      "overspend_amount": 399.32
     },
     {
       "account_id": "A204",
@@ -2015,7 +2349,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.194298,
+      "overspend_amount": 786.56
     },
     {
       "account_id": "A346",
@@ -2027,7 +2363,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.137521,
+      "overspend_amount": 1454.4
     },
     {
       "account_id": "A021",
@@ -2039,7 +2377,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.091879,
+      "overspend_amount": 393.61
     },
     {
       "account_id": "A340",
@@ -2051,7 +2391,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.2513,
+      "overspend_amount": 1039.48
     },
     {
       "account_id": "A183",
@@ -2063,7 +2405,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.048697,
+      "overspend_amount": 665.05
     },
     {
       "account_id": "A324",
@@ -2075,7 +2419,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.080053,
+      "overspend_amount": 544.58
     },
     {
       "account_id": "A011",
@@ -2087,7 +2433,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.165671,
+      "overspend_amount": 1196.05
     },
     {
       "account_id": "A353",
@@ -2099,7 +2447,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.39424,
+      "overspend_amount": 1370.62
     },
     {
       "account_id": "A202",
@@ -2111,7 +2461,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.177681,
+      "overspend_amount": 640.41
     },
     {
       "account_id": "A093",
@@ -2123,7 +2475,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.063083,
+      "overspend_amount": 372.39
     },
     {
       "account_id": "A246",
@@ -2135,7 +2489,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.064334,
+      "overspend_amount": 692.41
     },
     {
       "account_id": "A332",
@@ -2147,7 +2503,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.123956,
+      "overspend_amount": 611.63
     },
     {
       "account_id": "A336",
@@ -2159,7 +2517,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.069997,
+      "overspend_amount": 967.45
     },
     {
       "account_id": "A149",
@@ -2171,7 +2531,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.182186,
+      "overspend_amount": 598.13
     },
     {
       "account_id": "A092",
@@ -2183,7 +2545,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.122966,
+      "overspend_amount": 427.63
     },
     {
       "account_id": "A278",
@@ -2195,7 +2559,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.157699,
+      "overspend_amount": 844.98
     },
     {
       "account_id": "A057",
@@ -2207,7 +2573,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.134686,
+      "overspend_amount": 924.48
     },
     {
       "account_id": "A390",
@@ -2219,7 +2587,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.167314,
+      "overspend_amount": 501.64
     },
     {
       "account_id": "A101",
@@ -2231,7 +2601,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.10242,
+      "overspend_amount": 575.0
     },
     {
       "account_id": "A287",
@@ -2243,7 +2615,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.194399,
+      "overspend_amount": 533.0
     },
     {
       "account_id": "A208",
@@ -2255,7 +2629,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.020176,
+      "overspend_amount": 1415.06
     },
     {
       "account_id": "A276",
@@ -2267,7 +2643,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.261045,
+      "overspend_amount": 710.32
     },
     {
       "account_id": "A221",
@@ -2279,7 +2657,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.071293,
+      "overspend_amount": 823.77
     },
     {
       "account_id": "A209",
@@ -2291,7 +2671,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.10819,
+      "overspend_amount": 433.17
     },
     {
       "account_id": "A123",
@@ -2303,7 +2685,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.048289,
+      "overspend_amount": 3139.63
     },
     {
       "account_id": "A170",
@@ -2315,7 +2699,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.100519,
+      "overspend_amount": 361.95
     },
     {
       "account_id": "A333",
@@ -2327,7 +2713,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.252108,
+      "overspend_amount": 644.67
     },
     {
       "account_id": "A314",
@@ -2339,7 +2727,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.146788,
+      "overspend_amount": 388.79
     },
     {
       "account_id": "A139",
@@ -2351,7 +2741,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.06761,
+      "overspend_amount": 300.75
     },
     {
       "account_id": "A111",
@@ -2363,7 +2755,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.123244,
+      "overspend_amount": 524.87
     },
     {
       "account_id": "A096",
@@ -2375,7 +2769,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.153207,
+      "overspend_amount": 646.12
     },
     {
       "account_id": "A241",
@@ -2387,7 +2783,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.07162,
+      "overspend_amount": 397.72
     },
     {
       "account_id": "A102",
@@ -2399,7 +2797,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.029405,
+      "overspend_amount": 690.87
     },
     {
       "account_id": "A016",
@@ -2411,7 +2811,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.056608,
+      "overspend_amount": 355.18
     },
     {
       "account_id": "A073",
@@ -2423,7 +2825,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.008755,
+      "overspend_amount": 396.29
     },
     {
       "account_id": "A019",
@@ -2435,7 +2839,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.061597,
+      "overspend_amount": 274.95
     },
     {
       "account_id": "A255",
@@ -2447,7 +2853,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.090409,
+      "overspend_amount": 4289.05
     },
     {
       "account_id": "A163",
@@ -2459,7 +2867,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.113874,
+      "overspend_amount": 412.7
     },
     {
       "account_id": "A156",
@@ -2471,7 +2881,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.080234,
+      "overspend_amount": 306.03
     },
     {
       "account_id": "A369",
@@ -2483,7 +2895,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.150273,
+      "overspend_amount": 709.25
     },
     {
       "account_id": "A299",
@@ -2495,7 +2909,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.03374,
+      "overspend_amount": 917.83
     },
     {
       "account_id": "A258",
@@ -2507,7 +2923,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.195058,
+      "overspend_amount": 390.12
     },
     {
       "account_id": "A145",
@@ -2519,7 +2937,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.022609,
+      "overspend_amount": 484.93
     },
     {
       "account_id": "A027",
@@ -2531,7 +2951,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.095601,
+      "overspend_amount": 191.2
     },
     {
       "account_id": "A194",
@@ -2543,7 +2965,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.097153,
+      "overspend_amount": 301.78
     },
     {
       "account_id": "A116",
@@ -2555,7 +2979,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.083807,
+      "overspend_amount": 616.69
     },
     {
       "account_id": "A215",
@@ -2567,7 +2993,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.072617,
+      "overspend_amount": 2469.7
     },
     {
       "account_id": "A167",
@@ -2579,7 +3007,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.071703,
+      "overspend_amount": 2136.39
     },
     {
       "account_id": "A316",
@@ -2591,7 +3021,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.023258,
+      "overspend_amount": 372.77
     },
     {
       "account_id": "A256",
@@ -2603,7 +3035,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.116787,
+      "overspend_amount": 3146.07
     },
     {
       "account_id": "A095",
@@ -2615,7 +3049,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.064875,
+      "overspend_amount": 1296.74
     },
     {
       "account_id": "A252",
@@ -2627,7 +3063,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.083548,
+      "overspend_amount": 1203.54
     },
     {
       "account_id": "A106",
@@ -2639,7 +3077,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.074025,
+      "overspend_amount": 195.61
     },
     {
       "account_id": "A094",
@@ -2651,7 +3091,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.061854,
+      "overspend_amount": 2286.73
     },
     {
       "account_id": "A216",
@@ -2663,7 +3105,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.118618,
+      "overspend_amount": 338.28
     },
     {
       "account_id": "A306",
@@ -2675,7 +3119,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.006543,
+      "overspend_amount": 312.84
     },
     {
       "account_id": "A164",
@@ -2687,7 +3133,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.01961,
+      "overspend_amount": -787.68
     },
     {
       "account_id": "A109",
@@ -2699,7 +3147,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.138502,
+      "overspend_amount": 343.11
     },
     {
       "account_id": "A067",
@@ -2711,7 +3161,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.01401,
+      "overspend_amount": -660.29
     },
     {
       "account_id": "A285",
@@ -2723,7 +3175,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.006979,
+      "overspend_amount": -287.59
     },
     {
       "account_id": "A300",
@@ -2735,7 +3189,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.071303,
+      "overspend_amount": 2081.95
     },
     {
       "account_id": "A133",
@@ -2747,7 +3203,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.033022,
+      "overspend_amount": 1446.55
     },
     {
       "account_id": "A293",
@@ -2759,7 +3217,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.144008,
+      "overspend_amount": 592.13
     },
     {
       "account_id": "A171",
@@ -2771,7 +3231,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.078819,
+      "overspend_amount": 207.54
     },
     {
       "account_id": "A199",
@@ -2783,7 +3245,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.013381,
+      "overspend_amount": 385.24
     },
     {
       "account_id": "A382",
@@ -2795,7 +3259,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.078136,
+      "overspend_amount": 819.61
     },
     {
       "account_id": "A060",
@@ -2807,7 +3273,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.026366,
+      "overspend_amount": 444.3
     },
     {
       "account_id": "A172",
@@ -2819,7 +3287,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.034975,
+      "overspend_amount": 909.21
     },
     {
       "account_id": "A154",
@@ -2831,7 +3301,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.055042,
+      "overspend_amount": 160.34
     },
     {
       "account_id": "A224",
@@ -2843,7 +3315,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.036829,
+      "overspend_amount": 642.09
     },
     {
       "account_id": "A298",
@@ -2855,7 +3329,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.089653,
+      "overspend_amount": 1672.72
     },
     {
       "account_id": "A245",
@@ -2867,7 +3343,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.013766,
+      "overspend_amount": -440.62
     },
     {
       "account_id": "A232",
@@ -2879,7 +3357,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.022378,
+      "overspend_amount": 185.12
     },
     {
       "account_id": "A020",
@@ -2891,7 +3371,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.009479,
+      "overspend_amount": 218.06
     },
     {
       "account_id": "A189",
@@ -2903,7 +3385,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.023257,
+      "overspend_amount": -466.49
     },
     {
       "account_id": "A377",
@@ -2915,7 +3399,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.04778,
+      "overspend_amount": 1214.94
     },
     {
       "account_id": "A384",
@@ -2927,7 +3413,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.031948,
+      "overspend_amount": 465.91
     },
     {
       "account_id": "A320",
@@ -2939,7 +3427,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.023062,
+      "overspend_amount": 758.43
     },
     {
       "account_id": "A282",
@@ -2951,7 +3441,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.020452,
+      "overspend_amount": 556.71
     },
     {
       "account_id": "A262",
@@ -2963,7 +3455,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.058612,
+      "overspend_amount": 939.59
     },
     {
       "account_id": "A237",
@@ -2975,7 +3469,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.057771,
+      "overspend_amount": 359.22
     },
     {
       "account_id": "A005",
@@ -2987,7 +3483,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.003711,
+      "overspend_amount": -51.08
     },
     {
       "account_id": "A117",
@@ -2999,7 +3497,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.031162,
+      "overspend_amount": 358.21
     },
     {
       "account_id": "A400",
@@ -3011,7 +3511,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.046401,
+      "overspend_amount": 975.48
     },
     {
       "account_id": "A386",
@@ -3023,7 +3525,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.067339,
+      "overspend_amount": -1672.8
     },
     {
       "account_id": "A178",
@@ -3035,7 +3539,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.112415,
+      "overspend_amount": 1100.05
     },
     {
       "account_id": "A291",
@@ -3047,7 +3553,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.04598,
+      "overspend_amount": 771.53
     },
     {
       "account_id": "A398",
@@ -3059,7 +3567,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.045145,
+      "overspend_amount": 1532.1
     },
     {
       "account_id": "A055",
@@ -3071,7 +3581,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.018528,
+      "overspend_amount": 599.91
     },
     {
       "account_id": "A236",
@@ -3083,7 +3595,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.019956,
+      "overspend_amount": 194.14
     },
     {
       "account_id": "A198",
@@ -3095,7 +3609,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.094569,
+      "overspend_amount": -1594.86
     },
     {
       "account_id": "A394",
@@ -3107,7 +3623,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.054518,
+      "overspend_amount": -672.08
     },
     {
       "account_id": "A191",
@@ -3119,7 +3637,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.008781,
+      "overspend_amount": 89.44
     },
     {
       "account_id": "A158",
@@ -3131,7 +3651,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.029364,
+      "overspend_amount": 172.08
     },
     {
       "account_id": "A360",
@@ -3143,7 +3665,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.02518,
+      "overspend_amount": -766.53
     },
     {
       "account_id": "A015",
@@ -3155,7 +3679,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.02708,
+      "overspend_amount": 214.79
     },
     {
       "account_id": "A212",
@@ -3167,7 +3693,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.093497,
+      "overspend_amount": 1342.44
     },
     {
       "account_id": "A315",
@@ -3179,7 +3707,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.075004,
+      "overspend_amount": 641.73
     },
     {
       "account_id": "A127",
@@ -3191,7 +3721,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.067494,
+      "overspend_amount": 347.83
     },
     {
       "account_id": "A070",
@@ -3203,7 +3735,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.049251,
+      "overspend_amount": 675.09
     },
     {
       "account_id": "A072",
@@ -3215,7 +3749,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.024152,
+      "overspend_amount": 331.31
     },
     {
       "account_id": "A152",
@@ -3227,7 +3763,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.042499,
+      "overspend_amount": 479.99
     },
     {
       "account_id": "A379",
@@ -3239,7 +3777,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.128674,
+      "overspend_amount": -2000.29
     },
     {
       "account_id": "A205",
@@ -3251,7 +3791,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.073569,
+      "overspend_amount": 1101.21
     },
     {
       "account_id": "A181",
@@ -3263,7 +3805,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.058431,
+      "overspend_amount": -791.15
     },
     {
       "account_id": "A271",
@@ -3275,7 +3819,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.016055,
+      "overspend_amount": 107.45
     },
     {
       "account_id": "A242",
@@ -3287,7 +3833,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.002269,
+      "overspend_amount": 17.13
     },
     {
       "account_id": "A144",
@@ -3299,7 +3847,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.000744,
+      "overspend_amount": -7.05
     },
     {
       "account_id": "A026",
@@ -3311,7 +3861,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.026411,
+      "overspend_amount": 451.67
     },
     {
       "account_id": "A035",
@@ -3323,7 +3875,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.062261,
+      "overspend_amount": -2933.09
     },
     {
       "account_id": "A166",
@@ -3335,7 +3889,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.065036,
+      "overspend_amount": 632.53
     },
     {
       "account_id": "A289",
@@ -3347,7 +3903,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.068563,
+      "overspend_amount": -1663.41
     },
     {
       "account_id": "A195",
@@ -3359,7 +3917,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.064782,
+      "overspend_amount": 569.14
     },
     {
       "account_id": "A309",
@@ -3371,7 +3931,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.068232,
+      "overspend_amount": -819.64
     },
     {
       "account_id": "A136",
@@ -3383,7 +3945,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.114336,
+      "overspend_amount": -1793.03
     },
     {
       "account_id": "A071",
@@ -3395,7 +3959,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.041837,
+      "overspend_amount": -400.23
     },
     {
       "account_id": "A099",
@@ -3407,7 +3973,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.146592,
+      "overspend_amount": -6031.62
     },
     {
       "account_id": "A345",
@@ -3419,7 +3987,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.022476,
+      "overspend_amount": 331.37
     },
     {
       "account_id": "A364",
@@ -3431,7 +4001,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.009701,
+      "overspend_amount": 118.47
     },
     {
       "account_id": "A097",
@@ -3443,7 +4015,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.106183,
+      "overspend_amount": -2416.68
     },
     {
       "account_id": "A367",
@@ -3455,7 +4029,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.012462,
+      "overspend_amount": -104.04
     },
     {
       "account_id": "A217",
@@ -3467,7 +4043,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.020173,
+      "overspend_amount": 174.2
     },
     {
       "account_id": "A297",
@@ -3479,7 +4057,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.062485,
+      "overspend_amount": 881.63
     },
     {
       "account_id": "A062",
@@ -3491,7 +4071,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.011063,
+      "overspend_amount": 108.53
     },
     {
       "account_id": "A066",
@@ -3503,7 +4085,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.034346,
+      "overspend_amount": -279.87
     },
     {
       "account_id": "A342",
@@ -3515,7 +4099,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.032127,
+      "overspend_amount": -391.21
     },
     {
       "account_id": "A330",
@@ -3527,7 +4113,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.004943,
+      "overspend_amount": -70.61
     },
     {
       "account_id": "A375",
@@ -3539,7 +4127,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.041743,
+      "overspend_amount": 538.83
     },
     {
       "account_id": "A168",
@@ -3551,7 +4141,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.041598,
+      "overspend_amount": 404.0
     },
     {
       "account_id": "A065",
@@ -3563,7 +4155,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.073728,
+      "overspend_amount": -2629.0
     },
     {
       "account_id": "A128",
@@ -3575,7 +4169,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.030681,
+      "overspend_amount": -426.52
     },
     {
       "account_id": "A230",
@@ -3587,7 +4183,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.040835,
+      "overspend_amount": -455.69
     },
     {
       "account_id": "A229",
@@ -3599,7 +4197,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.015791,
+      "overspend_amount": -318.41
     },
     {
       "account_id": "A392",
@@ -3611,7 +4211,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.031898,
+      "overspend_amount": -383.38
     },
     {
       "account_id": "A368",
@@ -3623,7 +4225,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.022557,
+      "overspend_amount": 186.26
     },
     {
       "account_id": "A165",
@@ -3635,7 +4239,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.017136,
+      "overspend_amount": 209.19
     },
     {
       "account_id": "A238",
@@ -3647,7 +4253,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.042402,
+      "overspend_amount": 239.41
     },
     {
       "account_id": "A231",
@@ -3659,7 +4267,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.015493,
+      "overspend_amount": -90.25
     },
     {
       "account_id": "A326",
@@ -3671,7 +4281,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.08945,
+      "overspend_amount": -2760.78
     },
     {
       "account_id": "A045",
@@ -3683,7 +4295,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.033189,
+      "overspend_amount": -579.09
     },
     {
       "account_id": "A044",
@@ -3695,7 +4309,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.005017,
+      "overspend_amount": 32.86
     },
     {
       "account_id": "A120",
@@ -3707,7 +4323,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.016553,
+      "overspend_amount": -271.62
     },
     {
       "account_id": "A304",
@@ -3719,7 +4337,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.002663,
+      "overspend_amount": -24.1
     },
     {
       "account_id": "A046",
@@ -3731,7 +4351,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.044358,
+      "overspend_amount": 209.71
     },
     {
       "account_id": "A240",
@@ -3743,7 +4365,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.044304,
+      "overspend_amount": 321.65
     },
     {
       "account_id": "A053",
@@ -3755,7 +4379,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.083365,
+      "overspend_amount": -879.1
     },
     {
       "account_id": "A140",
@@ -3767,7 +4393,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.015685,
+      "overspend_amount": 82.63
     },
     {
       "account_id": "A334",
@@ -3779,7 +4407,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.040895,
+      "overspend_amount": -717.97
     },
     {
       "account_id": "A107",
@@ -3791,7 +4421,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.035532,
+      "overspend_amount": -323.86
     },
     {
       "account_id": "A114",
@@ -3803,7 +4435,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.035237,
+      "overspend_amount": 74.04
     },
     {
       "account_id": "A383",
@@ -3815,7 +4449,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.067309,
+      "overspend_amount": 249.59
     },
     {
       "account_id": "A113",
@@ -3827,7 +4463,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.014415,
+      "overspend_amount": 103.68
     },
     {
       "account_id": "A331",
@@ -3839,7 +4477,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.037735,
+      "overspend_amount": -347.21
     },
     {
       "account_id": "A197",
@@ -3851,7 +4491,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.01005,
+      "overspend_amount": 135.07
     },
     {
       "account_id": "A078",
@@ -3863,7 +4505,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.041047,
+      "overspend_amount": 326.93
     },
     {
       "account_id": "A277",
@@ -3875,7 +4519,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.085622,
+      "overspend_amount": 484.64
     },
     {
       "account_id": "A397",
@@ -3887,7 +4533,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.000284,
+      "overspend_amount": -1.68
     },
     {
       "account_id": "A022",
@@ -3899,7 +4547,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": true
+      "actual_overrun": true,
+      "overspend_pct": 0.154163,
+      "overspend_amount": 607.92
     },
     {
       "account_id": "A347",
@@ -3911,7 +4561,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.03078,
+      "overspend_amount": 232.82
     },
     {
       "account_id": "A399",
@@ -3923,7 +4575,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.079212,
+      "overspend_amount": 374.4
     },
     {
       "account_id": "A155",
@@ -3935,7 +4589,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.020331,
+      "overspend_amount": 109.86
     },
     {
       "account_id": "A068",
@@ -3947,7 +4603,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.142669,
+      "overspend_amount": -1261.04
     },
     {
       "account_id": "A319",
@@ -3959,7 +4617,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.06779,
+      "overspend_amount": -557.03
     },
     {
       "account_id": "A307",
@@ -3971,7 +4631,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.034922,
+      "overspend_amount": 119.52
     },
     {
       "account_id": "A085",
@@ -3983,7 +4645,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.049494,
+      "overspend_amount": 534.03
     },
     {
       "account_id": "A296",
@@ -3995,7 +4659,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.04879,
+      "overspend_amount": 179.68
     },
     {
       "account_id": "A311",
@@ -4007,7 +4673,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.049352,
+      "overspend_amount": 282.43
     },
     {
       "account_id": "A169",
@@ -4019,7 +4687,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.059618,
+      "overspend_amount": -216.1
     },
     {
       "account_id": "A247",
@@ -4031,7 +4701,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.033271,
+      "overspend_amount": -234.09
     },
     {
       "account_id": "A305",
@@ -4043,7 +4715,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.235815,
+      "overspend_amount": -2360.74
     },
     {
       "account_id": "A283",
@@ -4055,7 +4729,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.033969,
+      "overspend_amount": 339.68
     },
     {
       "account_id": "A083",
@@ -4067,7 +4743,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.084483,
+      "overspend_amount": -247.7
     },
     {
       "account_id": "A355",
@@ -4079,7 +4757,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.091522,
+      "overspend_amount": -1539.04
     },
     {
       "account_id": "A210",
@@ -4091,7 +4771,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.024245,
+      "overspend_amount": 145.85
     },
     {
       "account_id": "A131",
@@ -4103,7 +4785,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.062949,
+      "overspend_amount": -285.25
     },
     {
       "account_id": "A239",
@@ -4115,7 +4799,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.070206,
+      "overspend_amount": 300.94
     },
     {
       "account_id": "A393",
@@ -4127,7 +4813,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.019367,
+      "overspend_amount": -105.51
     },
     {
       "account_id": "A138",
@@ -4139,7 +4827,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.000499,
+      "overspend_amount": 3.52
     },
     {
       "account_id": "A042",
@@ -4151,7 +4841,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.029637,
+      "overspend_amount": 158.7
     },
     {
       "account_id": "A361",
@@ -4163,7 +4855,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.073523,
+      "overspend_amount": -636.13
     },
     {
       "account_id": "A284",
@@ -4175,7 +4869,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.039004,
+      "overspend_amount": -136.43
     },
     {
       "account_id": "A039",
@@ -4187,7 +4883,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.028513,
+      "overspend_amount": 254.82
     },
     {
       "account_id": "A130",
@@ -4199,7 +4897,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.024432,
+      "overspend_amount": -97.75
     },
     {
       "account_id": "A257",
@@ -4211,7 +4911,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.005928,
+      "overspend_amount": -92.0
     },
     {
       "account_id": "A147",
@@ -4223,7 +4925,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.056623,
+      "overspend_amount": -274.39
     },
     {
       "account_id": "A018",
@@ -4235,7 +4939,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.001592,
+      "overspend_amount": -23.48
     },
     {
       "account_id": "A074",
@@ -4247,7 +4953,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.008928,
+      "overspend_amount": 25.75
     },
     {
       "account_id": "A288",
@@ -4259,7 +4967,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.04747,
+      "overspend_amount": -176.81
     },
     {
       "account_id": "A281",
@@ -4271,7 +4981,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.129774,
+      "overspend_amount": -1869.04
     },
     {
       "account_id": "A380",
@@ -4283,7 +4995,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.008006,
+      "overspend_amount": -43.25
     },
     {
       "account_id": "A267",
@@ -4295,7 +5009,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.042956,
+      "overspend_amount": 171.54
     },
     {
       "account_id": "A234",
@@ -4307,7 +5023,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.075347,
+      "overspend_amount": 276.57
     },
     {
       "account_id": "A103",
@@ -4319,7 +5037,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.131071,
+      "overspend_amount": -520.12
     },
     {
       "account_id": "A396",
@@ -4331,7 +5051,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.019989,
+      "overspend_amount": 92.15
     },
     {
       "account_id": "A119",
@@ -4343,7 +5065,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.038211,
+      "overspend_amount": 130.89
     },
     {
       "account_id": "A038",
@@ -4355,7 +5079,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.068686,
+      "overspend_amount": -209.55
     },
     {
       "account_id": "A263",
@@ -4367,7 +5093,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.030411,
+      "overspend_amount": 68.66
     },
     {
       "account_id": "A001",
@@ -4379,7 +5107,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.015271,
+      "overspend_amount": -188.48
     },
     {
       "account_id": "A179",
@@ -4391,7 +5121,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.006661,
+      "overspend_amount": -27.54
     },
     {
       "account_id": "A141",
@@ -4403,7 +5135,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.046063,
+      "overspend_amount": -306.11
     },
     {
       "account_id": "A134",
@@ -4415,7 +5149,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.025173,
+      "overspend_amount": -112.09
     },
     {
       "account_id": "A132",
@@ -4427,7 +5163,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.055539,
+      "overspend_amount": 278.57
     },
     {
       "account_id": "A146",
@@ -4439,7 +5177,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.064771,
+      "overspend_amount": -721.01
     },
     {
       "account_id": "A076",
@@ -4451,7 +5191,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.0681,
+      "overspend_amount": -747.54
     },
     {
       "account_id": "A253",
@@ -4463,7 +5205,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.057855,
+      "overspend_amount": 115.71
     },
     {
       "account_id": "A126",
@@ -4475,7 +5219,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.039732,
+      "overspend_amount": -183.09
     },
     {
       "account_id": "A112",
@@ -4487,7 +5233,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.03641,
+      "overspend_amount": 137.4
     },
     {
       "account_id": "A069",
@@ -4499,7 +5247,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.032897,
+      "overspend_amount": 101.33
     },
     {
       "account_id": "A310",
@@ -4511,7 +5261,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.016454,
+      "overspend_amount": 169.33
     },
     {
       "account_id": "A338",
@@ -4523,7 +5275,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.017887,
+      "overspend_amount": 64.46
     },
     {
       "account_id": "A043",
@@ -4535,7 +5289,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.036159,
+      "overspend_amount": -145.52
     },
     {
       "account_id": "A275",
@@ -4547,7 +5303,9 @@
         "traffic_spike": true,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.038557,
+      "overspend_amount": -77.11
     },
     {
       "account_id": "A250",
@@ -4559,7 +5317,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.092364,
+      "overspend_amount": -402.48
     },
     {
       "account_id": "A348",
@@ -4571,7 +5331,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.0256,
+      "overspend_amount": -51.2
     },
     {
       "account_id": "A048",
@@ -4583,7 +5345,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.0187,
+      "overspend_amount": 45.88
     },
     {
       "account_id": "A270",
@@ -4595,7 +5359,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.001818,
+      "overspend_amount": -6.6
     },
     {
       "account_id": "A173",
@@ -4607,7 +5373,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.115316,
+      "overspend_amount": -230.63
     },
     {
       "account_id": "A108",
@@ -4619,7 +5387,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.052183,
+      "overspend_amount": 127.24
     },
     {
       "account_id": "A323",
@@ -4631,7 +5401,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.023502,
+      "overspend_amount": 60.77
     },
     {
       "account_id": "A002",
@@ -4643,7 +5415,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.03961,
+      "overspend_amount": 103.88
     },
     {
       "account_id": "A322",
@@ -4655,7 +5429,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.039897,
+      "overspend_amount": -123.88
     },
     {
       "account_id": "A274",
@@ -4667,7 +5443,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.048907,
+      "overspend_amount": -183.34
     },
     {
       "account_id": "A259",
@@ -4679,7 +5457,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.041945,
+      "overspend_amount": -291.89
     },
     {
       "account_id": "A363",
@@ -4691,7 +5471,9 @@
         "traffic_spike": true,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.068205,
+      "overspend_amount": 136.41
     },
     {
       "account_id": "A063",
@@ -4703,7 +5485,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.020028,
+      "overspend_amount": 40.06
     },
     {
       "account_id": "A175",
@@ -4715,7 +5499,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.00533,
+      "overspend_amount": 10.66
     },
     {
       "account_id": "A395",
@@ -4727,7 +5513,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": 0.016409,
+      "overspend_amount": 32.82
     },
     {
       "account_id": "A137",
@@ -4739,7 +5527,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.026277,
+      "overspend_amount": -79.01
     },
     {
       "account_id": "A387",
@@ -4751,7 +5541,9 @@
         "traffic_spike": false,
         "low_commitment": true
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.000363,
+      "overspend_amount": -0.73
     },
     {
       "account_id": "A385",
@@ -4763,7 +5555,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.042433,
+      "overspend_amount": -180.59
     },
     {
       "account_id": "A059",
@@ -4775,7 +5569,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.077425,
+      "overspend_amount": -324.96
     },
     {
       "account_id": "A328",
@@ -4787,7 +5583,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.083771,
+      "overspend_amount": -167.54
     },
     {
       "account_id": "A254",
@@ -4799,7 +5597,9 @@
         "traffic_spike": false,
         "low_commitment": false
       },
-      "actual_overrun": false
+      "actual_overrun": false,
+      "overspend_pct": -0.104919,
+      "overspend_amount": -295.44
     }
   ]
 }

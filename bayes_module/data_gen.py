@@ -1,4 +1,3 @@
-
 import csv
 import random
 from pathlib import Path
@@ -62,6 +61,9 @@ def generate_accounts(n=400):
             "cost_anomaly_alert": cost_anomaly_alert,
             "forecast_variance": forecast_variance,
             "actual_overrun": actual_overrun,
+            # Hidden truth, kept for scoring only: overspend as a share
+            # of the monthly bill (an overrun is more than 0.10).
+            "overspend_pct": round(overspend, 6),
         })
 
     return accounts
@@ -131,6 +133,7 @@ def main():
         "cost_anomaly_alert",
         "forecast_variance",
         "actual_overrun",
+        "overspend_pct",
     ]
 
     with OUTPUT.open("w", newline="", encoding="utf-8") as file:

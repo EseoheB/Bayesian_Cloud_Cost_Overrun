@@ -160,3 +160,12 @@ def test_truth_file_matches_the_planner_file(exported):
     for account in truth["accounts"]:
         assert isinstance(account["actual_overrun"], bool)
         assert set(account["true_causes"]) >= CAUSE_KEYS
+
+
+def test_true_overspend_agrees_with_the_overrun_flag_and_the_bill(exported):
+    _, truth = exported
+    for account in truth["accounts"]:
+        assert (account["overspend_pct"] > 0.10) == account["actual_overrun"]
+        assert account["overspend_amount"] == pytest.approx(
+            account["overspend_pct"] * account["monthly_bill"], abs=0.01
+        )

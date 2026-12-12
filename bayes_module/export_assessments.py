@@ -21,7 +21,10 @@ PLANNER_SOURCE = (
 
 TRUTH_NOTE = (
     "For scoring only. The planner must not read this file when "
-    "choosing a plan. Join to planner_risks.json by account_id."
+    "choosing a plan. Join to planner_risks.json by account_id. "
+    "overspend_pct is the true overspend as a share of the monthly bill "
+    "(an overrun is more than 0.10, negative means below plan). "
+    "overspend_amount is overspend_pct times the monthly bill, in C$."
 )
 
 
@@ -135,11 +138,14 @@ def build_truth_file(rows):
 
     for row in rows:
         account = row["account"]
+        overspend_pct = float(account["overspend_pct"])
         accounts.append({
             "account_id": account["account_id"],
             "monthly_bill": round(account["monthly_bill"], 2),
             "true_causes": true_causes(account),
             "actual_overrun": is_yes(account["actual_overrun"]),
+            "overspend_pct": round(overspend_pct, 6),
+            "overspend_amount": round(overspend_pct * account["monthly_bill"], 2),
         })
 
     return {"note": TRUTH_NOTE, "accounts": accounts}
