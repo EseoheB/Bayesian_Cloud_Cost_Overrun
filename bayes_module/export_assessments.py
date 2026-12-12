@@ -3,38 +3,26 @@ from pathlib import Path
 
 from bayes_module.assess import assess_account
 from bayes_module.decision import REVIEW_COST, REVIEW_HOURS, OVERRUN_SHARE
-from bayes_module.evaluate import load_accounts, full_evidence
+from bayes_module.evaluate import load_accounts, full_evidence, observable_evidence
 from bayes_module.whatif import what_if
+from knowledge_base import CloudKnowledgeBase
 
 DATA_FOLDER = Path(__file__).resolve().parent.parent / "data"
 ASSESSMENTS_FILE = DATA_FOLDER / "assessments.json"
 PLANNER_FILE = DATA_FOLDER / "planner_risks.json"
 TRUTH_FILE = DATA_FOLDER / "ground_truth.json"
 
-# The planner fixes these two causes. In real life nobody knows
-# them up front, so the model must not see them. It infers them.
-HIDDEN_NODES = ["IdleOrphanedResources", "AutoscalingMisconfigured"]
-
 PLANNER_SOURCE = (
-    "Synthetic accounts (seed 42) scored by the Bayesian network. "
-    "Evidence is observable signals only: traffic spike, commitment "
-    "coverage, GenAI workload, cost alert and forecast. Idle resources "
-    "and autoscaling are hidden and inferred by the network."
+    "Synthetic accounts (seed 42). The Knowledge Base turns each account's "
+    "raw data into evidence, and the Bayesian network scores it. Where the "
+    "Knowledge Base had too little data to answer a question, that node is "
+    "left out and the network estimates it."
 )
 
 TRUTH_NOTE = (
     "For scoring only. The planner must not read this file when "
     "choosing a plan. Join to planner_risks.json by account_id."
 )
-
-
-def observable_evidence(account):
-    """Everything we know about an account except the hidden causes."""
-    return {
-        node: state
-        for node, state in full_evidence(account).items()
-        if node not in HIDDEN_NODES
-    }
 
 
 def is_yes(value):
@@ -57,11 +45,20 @@ def round_all(values, digits=4):
     return {key: round(float(value), digits) for key, value in values.items()}
 
 
-def build_rows():
+def build_rows(use_kb=True):
+    """
+    One row per account. By default the evidence comes from the Knowledge
+    Base (the real pipeline). With use_kb=False it comes straight from the
+    CSV with the hidden causes removed (used to compare the two).
+    """
+    kb = CloudKnowledgeBase.from_file() if use_kb else None
     rows = []
 
     for account in load_accounts():
-        evidence = observable_evidence(account)
+        if use_kb:
+            evidence = kb.evidence(account["account_id"])
+        else:
+            evidence = observable_evidence(account)
 
         result = assess_account(
             evidence,

@@ -1,10 +1,12 @@
 import pytest
 
+from bayes_module.assess import assess_account
 from bayes_module.export_assessments import (
     build_rows,
     build_planner_file,
     build_truth_file,
 )
+from knowledge_base import CloudKnowledgeBase
 
 
 # The seven fields the planner's AccountRisk expects (from contracts.py).
@@ -107,13 +109,46 @@ def test_an_absent_cause_cannot_be_fixed_for_a_benefit(exported):
                 )
 
 
-def test_hidden_causes_and_the_truth_are_not_in_the_planner_file(exported):
+def test_the_truth_is_not_in_the_planner_file(exported):
     planner, _ = exported
     for account in planner["accounts"]:
-        assert "IdleOrphanedResources" not in account["evidence"]
-        assert "AutoscalingMisconfigured" not in account["evidence"]
+        assert "MonthlyCostOverrun" not in account["evidence"]
         assert "actual_overrun" not in account
         assert "true_causes" not in account
+
+
+def test_planner_evidence_is_exactly_what_the_knowledge_base_says(exported):
+    planner, _ = exported
+    kb = CloudKnowledgeBase.from_file()
+    for account in planner["accounts"]:
+        assert account["evidence"] == kb.evidence(account["account_id"])
+
+
+def test_planner_risk_matches_the_bn_on_the_knowledge_base_evidence(exported):
+    planner, _ = exported
+    kb = CloudKnowledgeBase.from_file()
+    for account in planner["accounts"]:
+        a = account["account_id"]
+        result = assess_account(kb.evidence(a), kb.monthly_bill(a), a)
+        assert account["p_overrun"] == pytest.approx(result["p_overrun"], abs=1e-4)
+
+
+def test_a_known_cause_is_certain_and_an_unknown_cause_is_estimated(exported):
+    planner, _ = exported
+    names = {"idle": "IdleOrphanedResources", "autoscaling": "AutoscalingMisconfigured"}
+    saw_unknown = False
+    for account in planner["accounts"]:
+        for cause, node in names.items():
+            state = account["evidence"].get(node)
+            value = account["p_causes"][cause]
+            if state == "Yes":
+                assert value == 1.0
+            elif state == "No":
+                assert value == 0.0
+            else:
+                saw_unknown = True
+                assert 0.0 < value < 1.0
+    assert saw_unknown
 
 
 def test_truth_file_matches_the_planner_file(exported):
