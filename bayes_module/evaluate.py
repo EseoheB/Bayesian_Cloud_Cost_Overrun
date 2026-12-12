@@ -1,10 +1,10 @@
-
 import csv
 from pathlib import Path
 
 from bayes_module.assess import assess_account
 from bayes_module.inference import query
 from bayes_module.decision import REVIEW_COST, OVERRUN_SHARE
+from knowledge_base import CloudKnowledgeBase
 
 DATA = Path(__file__).resolve().parent.parent / "data" / "accounts.csv"
 
@@ -60,6 +60,17 @@ def observable_evidence(account):
     }
 
 
+_KB = None
+
+
+def kb_evidence(account):
+    """What the Knowledge Base says about an account (loaded once)."""
+    global _KB
+    if _KB is None:
+        _KB = CloudKnowledgeBase.from_file()
+    return _KB.evidence(account["account_id"])
+
+
 # Each strategy takes one account and returns True (review) or False.
 STRATEGIES = {
     "Never review": lambda account: False,
@@ -90,6 +101,12 @@ STRATEGIES = {
     "Model scaled (observable evidence)": lambda account:
         assess_account(
             observable_evidence(account),
+            account["monthly_bill"]
+        )["flag"],
+
+    "Model scaled (KB evidence)": lambda account:
+        assess_account(
+            kb_evidence(account),
             account["monthly_bill"]
         )["flag"],
 
