@@ -8,7 +8,7 @@ Run from the planning_module folder with:  python run_all.py
 import sys
 
 from analysis import draw_chart, print_budget_table, print_hours_table, run_grid
-from baseline import print_comparison
+from baseline import load_ground_truth, print_comparison, print_truth_comparison
 from load_risks import BN_DATA, load_risks
 from planner import select_candidates
 from planner import make_plan
@@ -66,6 +66,9 @@ def main():
 
     section("4. Evaluation: BN-guided planner vs baselines")
     print_comparison(risks, budget=BUDGET)
+
+    section("5. Evaluation against the ground truth (scoring only)")
+    print_truth_comparison(risks, load_ground_truth(), budget=BUDGET)
 
 
 if __name__ == "__main__":

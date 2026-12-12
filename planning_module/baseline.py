@@ -8,7 +8,11 @@ from itertools import combinations
 
 from domain import State, apply, can_run, make_actions
 from load_risks import BN_DATA, load_risks
-from planner import FIX_ORDER, make_plan, net_saving
+
+import json
+from pathlib import Path
+
+from planner import FIX_ORDER, fixes_done, make_plan, net_saving
 
 BLIND_SHARE = 0.10   # baseline assumption: every fix avoids 10% of an account's avoidable cost
 
@@ -57,6 +61,53 @@ def biggest_bill_first(risks, hours, budget):
 def accounts_in(state):
     return ", ".join(sorted({acc for box, acc in state.ticked if box == "Reviewed"}))
 
+TRUTH_DATA = Path(__file__).resolve().parent.parent / "data" / "ground_truth.json"
+
+
+def load_ground_truth(path=TRUTH_DATA):
+    """Read the ground truth (for scoring only, never used to choose a plan), keyed by account_id."""
+    with open(path) as file:
+        data = json.load(file)
+    accounts = data["accounts"] if isinstance(data, dict) else data
+    return {a["account_id"]: a for a in accounts}
+
+
+def true_score(state, truth, budget):
+    """Score a finished plan against what really happened."""
+    saving, fixes, real_fixes, overruns_stopped = 0.0, 0, 0, 0
+    reviewed = {acc for box, acc in state.ticked if box == "Reviewed"}
+    for acc in reviewed:
+        key = fixes_done(state, acc)                    # e.g. "idle+genai"
+        if key == "none":
+            continue
+        gt = truth[acc]
+        for fix in key.split("+"):
+            fixes += 1
+            saving += gt["true_saving"][fix]            # 0 if the cause wasn't really there
+            if gt["true_causes"][fix]:
+                real_fixes += 1
+        if gt["actual_overrun"] and not gt["overrun_after_fixes"][key]:
+            overruns_stopped += 1                       # really overran, but not after these fixes
+    spent = budget - state.budget_left
+    return {"true_net": saving - spent, "real_fixes": real_fixes,
+            "fixes": fixes, "overruns_stopped": overruns_stopped}
+
+
+def print_truth_comparison(risks, truth, budget=500):
+    """Compare the three methods using the ground truth."""
+    print(f"True result from ground_truth.json (budget C${budget}):")
+    print("  True net = real bill reduction from the fixes minus engineer cost")
+    print(f"{'Hours':>5} | {'Method':<20} | {'True net':>12} | {'Real causes fixed':>17} | {'Overruns stopped':>16}")
+    for hours in [6, 10, 14]:
+        plans = {
+            "BN-guided planner": final_state(make_plan(risks, hours, budget)[0], risks, hours, budget),
+            "Planner without BN": final_state(make_plan(blind_risks(risks), hours, budget)[0], risks, hours, budget),
+            "Biggest bill first": biggest_bill_first(risks, hours, budget),
+        }
+        for name, state in plans.items():
+            s = true_score(state, truth, budget)
+            print(f"{hours:>5} | {name:<20} | C${s['true_net']:>10,.2f} | "
+                  f"{s['real_fixes']:>8} of {s['fixes']:<6} | {s['overruns_stopped']:>16}")
 
 def print_comparison(risks, budget=500):
     """Print the net saving of all three methods at 6, 10 and 14 hours."""
@@ -79,4 +130,7 @@ def print_comparison(risks, budget=500):
 
 
 if __name__ == "__main__":
-    print_comparison(load_risks(BN_DATA))
+    risks = load_risks(BN_DATA)
+    print_comparison(risks)
+    print()
+    print_truth_comparison(risks, load_ground_truth())
