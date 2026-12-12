@@ -22,13 +22,13 @@ In PowerShell, activate with `.venv\Scripts\Activate.ps1`. On macOS or Linux, ac
 
 | Command | What it does |
 |---|---|
-| `python -m pytest tests -v` | Runs all 65 tests: 42 for this module (own inference against pgmpy, the hand-off function, the what-if analysis and the planner export) and 23 for the Knowledge Base |
+| `python -m pytest tests -v` | Runs all 71 tests: this module (own inference against pgmpy, the hand-off function, the what-if analysis and the planner export) and the Knowledge Base |
 | `python -m bayes_module.whatif` | Prints the cause chances and the risk after each combination of fixes for one example account |
 | `python -m bayes_module.inference` | Checks all 1,024 stories sum to 1 and prints the seven worked queries |
 | `python -m bayes_module.decision` | Prints the decision rule for four bill sizes |
 | `python -m bayes_module.scenarios` | Prints the decision table for the four alert and forecast combinations across bill sizes |
 | `python -m bayes_module.sensitivity` | Varies the Overrun table and the Traffic Spike and Idle priors and shows whether flags change |
-| `python -m bayes_module.data_gen` | Regenerates `data/accounts.csv` (400 synthetic accounts, seed 42) |
+| `python -m bayes_module.data_gen` | Regenerates `data/accounts.csv` (400 synthetic accounts, seed 42, including the hidden true overspend) |
 | `python -m bayes_module.evaluate` | Compares the model with simple baselines on the synthetic accounts, including the Knowledge Base evidence |
 | `python -m bayes_module.export_assessments` | Reads the Knowledge Base evidence and writes `data/planner_risks.json`, `data/assessments.json` and `data/ground_truth.json` |
 | `python -m bayes_module.cost_overrun_module` | Runs the pgmpy version (cross-check only), prints the seven queries, and draws the network diagram. It also prints the original assignment's fixed C$1,000 decision check, kept for comparison. The final rule is in `decision.py` |
@@ -106,11 +106,45 @@ It returns a dictionary with these keys:
 
 ## Planner hand-off
 
-`data/planner_risks.json` has one entry per account. The evidence for each account comes from the Knowledge Base (`kb.evidence(account_id)`), so the flow is Knowledge Base, then Bayesian network, then planner. It has the fields the planner expects: `account_id`, `monthly_bill`, `p_overrun`, `avoidable_cost`, `expected_loss`, `p_causes` (keys idle, autoscaling, genai) and `risk_after_fixes` (8 keys, from `none` to `idle+autoscaling+genai`), plus the `evidence` used. Where the Knowledge Base had too little data to answer a question, that node is left out and the network estimates it. Where the Knowledge Base knows a cause, its entry in `p_causes` is 1.0 (Yes) or 0.0 (No). For the 400 synthetic accounts this flags 222 for review.
+Everything the planner needs is already saved in `data/`, so nobody has to re-run the Bayesian network to use it. To rebuild the files, run `python -m bayes_module.export_assessments` from the repo root.
 
-`risk_after_fixes` comes from a what-if approximation. We infer how likely each cause is from the evidence, set the fixed causes to No in a forward prediction, and scale the result so that `none` equals the account's current risk. This is not a full causal counterfactual, and it assumes a fix removes its cause completely.
+The flow is Knowledge Base, then Bayesian network, then planner. For each account the exporter takes the evidence from the Knowledge Base (`kb.evidence(account_id)`), runs the network, and writes one entry. Money is in Canadian dollars (C$). Accounts are sorted by expected loss, highest first, and `account_id` is unique, so it is the join key for every file.
 
-`data/ground_truth.json` holds the real causes and whether each account really overran. Join it to the planner file by `account_id` to score a plan. The planner must not read it when choosing a plan.
+### `data/planner_risks.json` (input for the planner)
+
+One entry per account, with the fields the planner expects plus the `evidence` used:
+
+| Field | Meaning |
+|---|---|
+| account_id | Unique id, such as A235 |
+| monthly_bill | The account's monthly bill |
+| p_overrun | Probability of a monthly cost overrun, between 0 and 1 |
+| avoidable_cost | 10% of the bill, the cost of a missed overrun |
+| expected_loss | p_overrun times avoidable_cost |
+| p_causes | Chance each fixable cause is present: `idle`, `autoscaling`, `genai` |
+| risk_after_fixes | Overrun probability after each combination of fixes (8 keys, from `none` to `idle+autoscaling+genai`) |
+| evidence | What the Knowledge Base told the network |
+
+How to read `p_causes`: where the Knowledge Base knows a cause, the value is exactly 1.0 (present) or 0.0 (absent). Where it did not have the data, the network estimates it, so the value is between 0 and 1. `risk_after_fixes["none"]` always equals `p_overrun`.
+
+`risk_after_fixes` comes from a what-if approximation. We infer how likely each cause is from the evidence, set the fixed causes to No in a forward prediction, and scale the result so that `none` equals the account's current risk. This is not a full causal counterfactual, and it assumes a fix removes its cause completely. Fixing a cause that is absent changes nothing.
+
+The review flag in `data/assessments.json` (222 accounts) uses the network's own rule: review when `expected_loss` is above C$125. The planner does not have to follow it. It makes its own choice under its limits (analyst hours and budget), using `p_causes` and `risk_after_fixes`.
+
+### `data/ground_truth.json` (for scoring only)
+
+The planner must not read this file when choosing a plan. Join it to the planner file by `account_id` to score a plan:
+
+| Field | Meaning |
+|---|---|
+| true_causes | Which causes really exist: idle, autoscaling, genai, traffic_spike, low_commitment (true or false) |
+| actual_overrun | True if the account really overran its budget by more than 10% |
+| overspend_pct | The true overspend as a share of the bill. An overrun is above 0.10. A negative value means below plan |
+| overspend_amount | overspend_pct times the monthly bill, in C$ |
+| true_saving | What fixing each cause really removes from the bill, in C$ (idle 8% of the bill, autoscaling 10%, GenAI 10%). It is 0 where the cause is not present, and savings add up across fixes |
+| overrun_after_fixes | Whether the account would still overrun after each of the same 8 fix combinations used by `risk_after_fixes` |
+
+`true_saving` is the reduction of the bill. The planner's net saving is a risk drop times the avoidable cost, so the two measure different things. Report both when scoring a plan, and say which is which. The effect sizes are set in `data_gen.py`.
 
 ## Files
 
