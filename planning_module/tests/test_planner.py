@@ -13,7 +13,7 @@ sys.path.insert(0, str(MODULE_DIR))
 from baseline import blind_risks, final_state                     # noqa: E402
 from contracts import AccountRisk                                 # noqa: E402
 from domain import CUTOFF, State, apply, can_run, make_actions    # noqa: E402
-from load_risks import load_risks                                 # noqa: E402
+from load_risks import BN_DATA, load_risks                               # noqa: E402
 from planner import PlannedAction, make_plan, net_saving          # noqa: E402
 
 SAMPLE = MODULE_DIR / "sample_risks.json"
@@ -130,3 +130,26 @@ def test_bn_guided_beats_planner_without_bn(risks, hours):
     blind_plan, _, _ = make_plan(blind_risks(risks), hours, 500)
     blind_score = net_saving(final_state(blind_plan, risks, hours, 500), risks, 500)
     assert guided_score >= blind_score
+
+
+# ---------- Hand-off 1 on the real data: BN output -> planner ----------
+
+def test_real_bn_output_loads():
+    """The real planner_risks.json loads as valid AccountRisk records."""
+    real = load_risks(BN_DATA)
+    assert len(real) > 0
+    assert len({r.account_id for r in real}) == len(real)      # account_id is unique
+    for r in real:
+        assert 0 <= r.p_overrun <= 1
+        assert set(r.p_causes) == {"idle", "autoscaling", "genai"}
+        assert all(0 <= p <= 1 for p in r.p_causes.values())
+        assert set(r.risk_after_fixes) == WHAT_IF_KEYS
+
+
+def test_planner_runs_on_real_bn_output():
+    """The planner gives a valid plan on the real data within 10 hours and C$500."""
+    plan, score, _ = make_plan(load_risks(BN_DATA), hours=10, budget=500)
+    assert plan, "expected a non-empty plan"
+    assert score > 0
+    assert sum(step.hours_used for step in plan) <= 10
+    assert sum(step.cost for step in plan) <= 500
