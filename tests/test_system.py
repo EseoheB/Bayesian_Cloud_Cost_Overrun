@@ -1,4 +1,3 @@
-cat > tests/test_system.py <<'EOF'
 import json
 
 import pytest
@@ -92,4 +91,3 @@ def test_the_score_uses_the_ground_truth_only_after_the_plan_is_made(result):
     assert set(score) == {"true_net", "real_fixes", "fixes", "overruns_stopped"}
     assert 0 <= score["real_fixes"] <= score["fixes"]
     assert score["overruns_stopped"] >= 0
-EOF

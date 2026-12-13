@@ -1,4 +1,3 @@
-cat > run_system.py <<'EOF'
 """
 One command for the whole system: Knowledge Base -> Bayesian Network ->
 Planner -> Search hand-off, then a score against the ground truth.
@@ -204,4 +203,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-EOF
