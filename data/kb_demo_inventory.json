@@ -1,0 +1,512 @@
+{
+  "source": "Hand-made inventories for the planner's test accounts A to F. The KB's evidence for these equals sample_risks.json.",
+  "accounts": [
+    {
+      "account_id": "A",
+      "monthly_bill": 20000.0,
+      "connected": [
+        "billing",
+        "inventory"
+      ],
+      "billing": {
+        "services": [
+          "Amazon Bedrock",
+          "Block Storage",
+          "Compute",
+          "Load Balancing"
+        ],
+        "run_rate_rise_pct": 18.0,
+        "forecast_revision_pct": 14.0
+      },
+      "resources": [
+        {
+          "id": "A-asg-1",
+          "type": "autoscaling_group",
+          "monthly_cost": 0.0,
+          "region": "ca-central-1"
+        },
+        {
+          "id": "A-lb-1",
+          "type": "load_balancer",
+          "monthly_cost": 200.0,
+          "routes_to": "A-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "A-ip-1",
+          "type": "public_ip",
+          "monthly_cost": 3.65,
+          "associated_with": "A-lb-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "A-vm-1",
+          "type": "vm",
+          "monthly_cost": 1600.0,
+          "member_of": "A-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "A-disk-1",
+          "type": "disk",
+          "monthly_cost": 200.0,
+          "attached_to": "A-vm-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "A-vm-2",
+          "type": "vm",
+          "monthly_cost": 1600.0,
+          "member_of": "A-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "A-disk-2",
+          "type": "disk",
+          "monthly_cost": 200.0,
+          "attached_to": "A-vm-2",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "A-vm-3",
+          "type": "vm",
+          "monthly_cost": 1600.0,
+          "region": "ca-central-1"
+        },
+        {
+          "id": "A-disk-3",
+          "type": "disk",
+          "monthly_cost": 200.0,
+          "attached_to": "A-vm-3",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "A-genai-1",
+          "type": "genai_endpoint",
+          "monthly_cost": 4000.0,
+          "region": "ca-central-1"
+        }
+      ]
+    },
+    {
+      "account_id": "B",
+      "monthly_bill": 3000.0,
+      "connected": [
+        "billing",
+        "inventory"
+      ],
+      "billing": {
+        "services": [
+          "Block Storage",
+          "Compute",
+          "Load Balancing"
+        ],
+        "run_rate_rise_pct": 3.0,
+        "forecast_revision_pct": 4.0
+      },
+      "resources": [
+        {
+          "id": "B-asg-1",
+          "type": "autoscaling_group",
+          "monthly_cost": 0.0,
+          "region": "ca-central-1"
+        },
+        {
+          "id": "B-lb-1",
+          "type": "load_balancer",
+          "monthly_cost": 30.0,
+          "routes_to": "B-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "B-ip-1",
+          "type": "public_ip",
+          "monthly_cost": 3.65,
+          "associated_with": "B-lb-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "B-vm-1",
+          "type": "vm",
+          "monthly_cost": 240.0,
+          "member_of": "B-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "B-disk-1",
+          "type": "disk",
+          "monthly_cost": 30.0,
+          "attached_to": "B-vm-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "B-vm-2",
+          "type": "vm",
+          "monthly_cost": 240.0,
+          "member_of": "B-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "B-disk-2",
+          "type": "disk",
+          "monthly_cost": 30.0,
+          "attached_to": "B-vm-2",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "B-vm-3",
+          "type": "vm",
+          "monthly_cost": 240.0,
+          "region": "ca-central-1"
+        },
+        {
+          "id": "B-disk-3",
+          "type": "disk",
+          "monthly_cost": 30.0,
+          "attached_to": "B-vm-3",
+          "region": "ca-central-1"
+        }
+      ]
+    },
+    {
+      "account_id": "C",
+      "monthly_bill": 12000.0,
+      "connected": [
+        "billing",
+        "inventory"
+      ],
+      "billing": {
+        "services": [
+          "Block Storage",
+          "Compute",
+          "Load Balancing"
+        ],
+        "run_rate_rise_pct": 15.0,
+        "forecast_revision_pct": 6.0
+      },
+      "resources": [
+        {
+          "id": "C-asg-1",
+          "type": "autoscaling_group",
+          "monthly_cost": 0.0,
+          "region": "ca-central-1"
+        },
+        {
+          "id": "C-lb-1",
+          "type": "load_balancer",
+          "monthly_cost": 120.0,
+          "routes_to": "C-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "C-ip-1",
+          "type": "public_ip",
+          "monthly_cost": 3.65,
+          "associated_with": "C-lb-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "C-vm-1",
+          "type": "vm",
+          "monthly_cost": 960.0,
+          "member_of": "C-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "C-disk-1",
+          "type": "disk",
+          "monthly_cost": 120.0,
+          "attached_to": "C-vm-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "C-vm-2",
+          "type": "vm",
+          "monthly_cost": 960.0,
+          "member_of": "C-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "C-disk-2",
+          "type": "disk",
+          "monthly_cost": 120.0,
+          "attached_to": "C-vm-2",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "C-vm-3",
+          "type": "vm",
+          "monthly_cost": 960.0,
+          "region": "ca-central-1"
+        },
+        {
+          "id": "C-disk-3",
+          "type": "disk",
+          "monthly_cost": 120.0,
+          "attached_to": "C-vm-3",
+          "region": "ca-central-1"
+        }
+      ]
+    },
+    {
+      "account_id": "D",
+      "monthly_bill": 45000.0,
+      "connected": [
+        "billing",
+        "inventory"
+      ],
+      "billing": {
+        "services": [
+          "Block Storage",
+          "Compute",
+          "Load Balancing",
+          "Vertex AI"
+        ],
+        "run_rate_rise_pct": 6.0,
+        "forecast_revision_pct": 16.0
+      },
+      "resources": [
+        {
+          "id": "D-asg-1",
+          "type": "autoscaling_group",
+          "monthly_cost": 0.0,
+          "region": "ca-central-1"
+        },
+        {
+          "id": "D-lb-1",
+          "type": "load_balancer",
+          "monthly_cost": 450.0,
+          "routes_to": "D-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "D-ip-1",
+          "type": "public_ip",
+          "monthly_cost": 3.65,
+          "associated_with": "D-lb-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "D-vm-1",
+          "type": "vm",
+          "monthly_cost": 3600.0,
+          "member_of": "D-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "D-disk-1",
+          "type": "disk",
+          "monthly_cost": 450.0,
+          "attached_to": "D-vm-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "D-vm-2",
+          "type": "vm",
+          "monthly_cost": 3600.0,
+          "member_of": "D-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "D-disk-2",
+          "type": "disk",
+          "monthly_cost": 450.0,
+          "attached_to": "D-vm-2",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "D-vm-3",
+          "type": "vm",
+          "monthly_cost": 3600.0,
+          "region": "ca-central-1"
+        },
+        {
+          "id": "D-disk-3",
+          "type": "disk",
+          "monthly_cost": 450.0,
+          "attached_to": "D-vm-3",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "D-genai-1",
+          "type": "genai_endpoint",
+          "monthly_cost": 9000.0,
+          "region": "ca-central-1"
+        }
+      ]
+    },
+    {
+      "account_id": "E",
+      "monthly_bill": 8000.0,
+      "connected": [
+        "billing",
+        "inventory"
+      ],
+      "billing": {
+        "services": [
+          "Block Storage",
+          "Compute",
+          "Load Balancing"
+        ],
+        "run_rate_rise_pct": 22.0,
+        "forecast_revision_pct": 19.0
+      },
+      "resources": [
+        {
+          "id": "E-asg-1",
+          "type": "autoscaling_group",
+          "monthly_cost": 0.0,
+          "region": "ca-central-1"
+        },
+        {
+          "id": "E-lb-1",
+          "type": "load_balancer",
+          "monthly_cost": 80.0,
+          "routes_to": "E-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "E-ip-1",
+          "type": "public_ip",
+          "monthly_cost": 3.65,
+          "associated_with": "E-lb-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "E-vm-1",
+          "type": "vm",
+          "monthly_cost": 640.0,
+          "member_of": "E-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "E-disk-1",
+          "type": "disk",
+          "monthly_cost": 80.0,
+          "attached_to": "E-vm-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "E-vm-2",
+          "type": "vm",
+          "monthly_cost": 640.0,
+          "member_of": "E-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "E-disk-2",
+          "type": "disk",
+          "monthly_cost": 80.0,
+          "attached_to": "E-vm-2",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "E-vm-3",
+          "type": "vm",
+          "monthly_cost": 640.0,
+          "region": "ca-central-1"
+        },
+        {
+          "id": "E-disk-3",
+          "type": "disk",
+          "monthly_cost": 80.0,
+          "attached_to": "E-vm-3",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "E-disk-old",
+          "type": "disk",
+          "monthly_cost": 120.0,
+          "region": "ca-central-1"
+        }
+      ]
+    },
+    {
+      "account_id": "F",
+      "monthly_bill": 30000.0,
+      "connected": [
+        "billing",
+        "inventory"
+      ],
+      "billing": {
+        "services": [
+          "Azure OpenAI",
+          "Block Storage",
+          "Compute",
+          "Load Balancing"
+        ],
+        "run_rate_rise_pct": 2.0,
+        "forecast_revision_pct": 5.0
+      },
+      "resources": [
+        {
+          "id": "F-asg-1",
+          "type": "autoscaling_group",
+          "monthly_cost": 0.0,
+          "region": "ca-central-1"
+        },
+        {
+          "id": "F-lb-1",
+          "type": "load_balancer",
+          "monthly_cost": 300.0,
+          "routes_to": "F-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "F-ip-1",
+          "type": "public_ip",
+          "monthly_cost": 3.65,
+          "associated_with": "F-lb-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "F-vm-1",
+          "type": "vm",
+          "monthly_cost": 2400.0,
+          "member_of": "F-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "F-disk-1",
+          "type": "disk",
+          "monthly_cost": 300.0,
+          "attached_to": "F-vm-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "F-vm-2",
+          "type": "vm",
+          "monthly_cost": 2400.0,
+          "member_of": "F-asg-1",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "F-disk-2",
+          "type": "disk",
+          "monthly_cost": 300.0,
+          "attached_to": "F-vm-2",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "F-vm-3",
+          "type": "vm",
+          "monthly_cost": 2400.0,
+          "region": "ca-central-1"
+        },
+        {
+          "id": "F-disk-3",
+          "type": "disk",
+          "monthly_cost": 300.0,
+          "attached_to": "F-vm-3",
+          "region": "ca-central-1"
+        },
+        {
+          "id": "F-genai-1",
+          "type": "genai_endpoint",
+          "monthly_cost": 6000.0,
+          "region": "ca-central-1"
+        }
+      ]
+    }
+  ]
+}
