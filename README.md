@@ -16,8 +16,8 @@ None of the components can answer the question alone: the KB knows facts but not
 |---|---|---|
 | Jennifer | Knowledge Base, README and report assembly | `knowledge_base/` |
 | Rabiat | Bayesian Network, sample data, evaluation | `bayes_module/` |
-| Isuri | AI Planning, integration | `planning_module/` *(to be merged)* |
-| Qiduo | Search (A*), demo video and slides | `search_module/` *(to be merged)* |
+| Isuri | AI Planning, integration | `planning_module/` |
+| Qiduo | Search (A*), demo video and slides | `search_module/` *(on the `search-module` branch, to be merged)* |
 
 ## Setup
 
@@ -29,16 +29,37 @@ pip install -r requirements.txt
 
 Run everything from the repo root with `python -m ...`.
 
-## Run it
+## Run the whole system
+
+From the repo root, after installing the requirements:
+
+```
+python run_system.py
+```
+
+Optional: `python run_system.py --hours 6 --budget 500`
+
+It runs the Knowledge Base, the Bayesian Network, the planner and the Search hand-off, and then scores the plan against the ground truth. It prints one section for each stage:
+
+1. **Knowledge Base:** raw data to evidence for 400 accounts
+2. **Bayesian Network:** risk, review flag and what-if for every account
+3. **Planner:** the best plan for the analyst hours and budget
+4. **Search hand-off:** the resource each fix should act on
+5. **Score:** the plan checked against the ground truth (never used to choose the plan)
+
+The default run (10 analyst hours, C$500) should end with a true net saving of C$28,922.02, 4 of 4 real causes fixed and 2 overruns stopped.
+
+Run all tests with: `python -m pytest tests -q` (80 tests)
+
+## Run each part on its own
 
 | Command | What it does |
 |---|---|
-| `python -m pytest tests -v` | All tests |
 | `python -m knowledge_base.run_pipeline` | KB → BN on 400 synthetic accounts, writes `data/kb_assessments.json` |
 | `python -m knowledge_base.run_pipeline --demo` | KB → BN on demo accounts A to F |
 | `python -m knowledge_base.run_pipeline --demo --explain E` | Shows the KB's reasoning for one account |
 | `python -m bayes_module.assess` | BN hand-off example |
-| *Planning and Search commands will be added when those modules are merged* | |
+| `cd planning_module && python run_all.py` | Planner on its own: plan, quality analysis and baseline comparison |
 
 ## Hand-offs between components
 
