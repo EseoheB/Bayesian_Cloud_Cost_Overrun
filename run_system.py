@@ -1,3 +1,4 @@
+cat > run_system.py <<'EOF'
 """
 One command for the whole system: Knowledge Base -> Bayesian Network ->
 Planner -> Search hand-off, then a score against the ground truth.
@@ -12,8 +13,9 @@ What happens, in order:
      (and assessments.json and ground_truth.json).
   3. Planner: reads planner_risks.json and chooses reviews and fixes within
      the analyst hours and the budget.
-  4. Search hand-off: for every fix in the plan, the Knowledge Base says which
-     resources the fix should act on. Search will take this list as its input.
+  4. Search: for every fix in the plan, the Knowledge Base says which
+     resources the fix should act on, and A* finds the cheapest order of
+     engineer steps (for example snapshot a disk, then delete it).
   5. Scoring: the plan is compared with ground_truth.json. The planner never
      reads that file when it chooses the plan.
 """
@@ -42,6 +44,7 @@ from bayes_module.export_assessments import (  # noqa: E402
     write_json,
 )
 from knowledge_base import CloudKnowledgeBase  # noqa: E402
+from search_module.run_search import run_plan  # noqa: E402
 
 HOURS = 10
 BUDGET = 500
@@ -80,21 +83,22 @@ def planner_step(hours, budget):
 
 def search_handoff(kb, plan):
     """
-    Step 4: for each fix step, the resources the fix should act on.
-    Review steps need no targets. Targets come from the Knowledge Base,
-    so the planner stays independent of it.
+    Step 4: for each fix step, the resources the fix should act on, and the
+    cheapest order of steps that A* finds for it.
+    Review steps need no search. Targets come from the Knowledge Base, so the
+    planner stays independent of it.
     """
+    searched = run_plan(plan, kb)
+    fix_steps = [step for step in plan if step.action != "review_account"]
     handoff = []
 
-    for step in plan:
-        if step.action == "review_account":
-            continue
-
+    for step, found in zip(fix_steps, searched):
         handoff.append({
             "account_id": step.account_id,
             "action": step.action,
             "targets": kb.fix_targets(step.account_id)[step.action],
             "unchecked": kb.unchecked(step.account_id)[step.action],
+            "search": found,
         })
 
     return handoff
@@ -159,16 +163,25 @@ def print_report(result):
     print(f"  Hours used: {stats['hours_used']:g} of {hours:g}, "
           f"budget used: C${stats['budget_used']:.2f} of C${budget:g}")
 
-    section("4. Search hand-off: where each fix should act")
+    section("4. Search: the cheapest order of steps for each fix (A*)")
     if not result["handoff"]:
         print("  The plan has no fix steps.")
+    minutes = 0
     for item in result["handoff"]:
+        found = item["search"]
         targets = ", ".join(item["targets"]) or "none confirmed"
         print(f"  {item['action']}({item['account_id']}): {targets}")
         if item["unchecked"]:
             print(f"      could not be checked (missing data): "
                   f"{', '.join(item['unchecked'])}")
-    print("  Search (A*) is not connected yet. It will read this list.")
+        for note in found.notes:
+            print(f"      note: {note}")
+        for number, name in enumerate(found.steps, start=1):
+            print(f"      {number}. {name}")
+        print(f"      {found.minutes} min = C${found.engineer_cost:.2f} engineer time, "
+              f"{found.nodes_expanded} nodes expanded")
+        minutes += found.minutes
+    print(f"  Whole plan: {minutes} min of engineer time")
 
     section("5. Score against the ground truth (never used to choose the plan)")
     score = result["truth_score"]
@@ -191,3 +204,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+EOF

@@ -1,3 +1,4 @@
+cat > tests/test_system.py <<'EOF'
 import json
 
 import pytest
@@ -52,6 +53,27 @@ def test_the_handoff_has_one_entry_per_fix_step(result):
         assert item["action"] == step.action
 
 
+@pytest.mark.parametrize("hours", [6, 10, 14])
+def test_search_solves_every_planned_fix(hours):
+    outcome = run_system.run_system(hours=hours, write_files=False)
+    for item in outcome["handoff"]:
+        found = item["search"]
+        assert found.account_id == item["account_id"]
+        assert found.action == item["action"]
+        assert found.algorithm == "A*"
+        assert found.solved
+        assert found.steps
+        assert found.minutes > 0
+        assert found.engineer_cost == pytest.approx(found.minutes / 60 * 62.50, abs=0.01)
+
+
+def test_search_input_comes_from_the_planner_and_the_knowledge_base(result):
+    planned = [(s.account_id, s.action) for s in result["plan"]
+               if s.action != "review_account"]
+    searched = [(i["search"].account_id, i["search"].action) for i in result["handoff"]]
+    assert searched == planned
+
+
 def test_the_planner_file_is_up_to_date_with_the_knowledge_base_and_the_bn(result):
     with open(PLANNER_FILE) as file:
         saved = {a["account_id"]: a for a in json.load(file)["accounts"]}
@@ -70,3 +92,4 @@ def test_the_score_uses_the_ground_truth_only_after_the_plan_is_made(result):
     assert set(score) == {"true_net", "real_fixes", "fixes", "overruns_stopped"}
     assert 0 <= score["real_fixes"] <= score["fixes"]
     assert score["overruns_stopped"] >= 0
+EOF
