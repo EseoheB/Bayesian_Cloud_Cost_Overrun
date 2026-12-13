@@ -17,7 +17,7 @@ None of the components can answer the question alone: the KB knows facts but not
 | Jennifer | Knowledge Base, README and report assembly | `knowledge_base/` |
 | Rabiat | Bayesian Network, sample data, evaluation | `bayes_module/` |
 | Isuri | AI Planning, integration | `planning_module/` |
-| Qiduo | Search (A*), demo video and slides | `search_module/` *(on the `search-module` branch, to be merged)* |
+| Qiduo | Search (A*), demo video and slides | `search_module/` |
 
 ## Setup
 
@@ -44,7 +44,7 @@ It runs the Knowledge Base, the Bayesian Network, the planner and the Search han
 1. **Knowledge Base:** raw data to evidence for 400 accounts
 2. **Bayesian Network:** risk, review flag and what-if for every account
 3. **Planner:** the best plan for the analyst hours and budget
-4. **Search hand-off:** the resource each fix should act on
+4. **Search (A\*):** for each fix, the resources it should act on and the cheapest order of engineer steps, with the minutes and engineer cost
 5. **Score:** the plan checked against the ground truth (never used to choose the plan)
 
 The default run (10 analyst hours, C$500) should end with a true net saving of C$28,922.02, 4 of 4 real causes fixed and 2 overruns stopped.
