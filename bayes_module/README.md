@@ -21,7 +21,7 @@ In PowerShell, activate with `.venv\Scripts\Activate.ps1`. On macOS or Linux, ac
 
 | Command | What it does |
 |---|---|
-| `python -m pytest tests -v` | Runs all 71 tests: this module (own inference against pgmpy, the hand-off function, the what-if analysis and the planner export) and the Knowledge Base |
+| `python -m pytest tests -v` | Runs all 103 tests: this module (own inference against pgmpy, the hand-off function, the what-if analysis and the planner export), the Knowledge Base, Search and the whole-system run |
 | `python -m bayes_module.whatif` | Prints the cause chances and the risk after each combination of fixes for one example account |
 | `python -m bayes_module.inference` | Checks all 1,024 stories sum to 1 and prints the seven worked queries |
 | `python -m bayes_module.decision` | Prints the decision rule for four bill sizes |
