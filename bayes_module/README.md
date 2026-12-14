@@ -1,6 +1,5 @@
 # Bayesian Network module: monthly cloud cost overrun risk
 
-Owner: Rabiat
 
 ## What it does
 
