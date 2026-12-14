@@ -77,7 +77,7 @@ From the repo root:
 | Command | What it does |
 |---|---|
 | `python -m search_module.run_search` | Runs Search on every fix in the planner's plan and prints the step lists |
-| `python -m search_module.run_search --sample` | The same on the planner's sample accounts A–F (demo Knowledge Base) |
+| `python -m search_module.run_search --sample` | The same on the planner's sample accounts A to F (demo Knowledge Base) |
 | `python -m search_module.run_search --compare` | Also runs A* with h1, UCS and BFS on each fix |
 | `python -m search_module.run_search --json` | Prints the `SearchResult` list as JSON |
 | `python -m search_module.run_search --account A028` | One fix in one of the 400 accounts, with all algorithms (good for the demo) |

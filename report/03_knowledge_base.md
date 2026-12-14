@@ -4,7 +4,7 @@
 
 The Bayesian Network (BN) needs answers to seven questions about each account, such as "Are there idle resources?" or "Did the cost alert fire?". A FinOps analyst doesn't get these answers directly. They get raw data: CPU use per machine, lists of disks, autoscaling settings, the bill, and alert and forecast numbers.
 
-The Knowledge Base (KB) turns this raw data into the BN's answers. It stores the data as **facts** and uses **IF–THEN rules** to reach conclusions. It also tells Search which resources each fix should act on.
+The Knowledge Base (KB) turns this raw data into the BN's answers. It stores the data as **facts** and uses **IF-THEN rules** to reach conclusions. It also tells Search which resources each fix should act on.
 
 ## 3.2 How knowledge is stored
 
@@ -20,7 +20,7 @@ Figure 3.1 shows the whole Knowledge Base: the resource types, the kinds of fact
 
 **Types (ontology).** Each resource has a type, and the types are grouped. For example, a disk is a storage resource, and a storage resource is a resource. A GenAI endpoint is both a compute resource and a GenAI service. One rule passes these groups down, so a rule written for "any GenAI service" works for every GenAI endpoint.
 
-**Rules.** There are 34 IF–THEN rules. Some examples:
+**Rules.** There are 34 IF-THEN rules. Some examples:
 
 | Rule | In plain words |
 |---|---|

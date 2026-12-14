@@ -49,7 +49,7 @@ It runs the Knowledge Base, the Bayesian Network, the planner and the Search han
 
 The default run (10 analyst hours, C$500) should end with a true net saving of C$28,922.02, 4 of 4 real causes fixed and 2 overruns stopped.
 
-Run all tests with: `python -m pytest tests -q` (80 tests)
+Run all tests with: `python -m pytest tests -q` (103 tests)
 
 ## Run each part on its own
 
